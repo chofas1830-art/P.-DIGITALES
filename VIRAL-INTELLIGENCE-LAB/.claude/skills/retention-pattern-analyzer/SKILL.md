@@ -8,6 +8,7 @@ description: Pone a prueba si un rasgo (tipo de título, primer fotograma, ritmo
 python3 scripts/patrones.py datos.csv --si "titulo~^why" --grupo creador
 python3 scripts/patrones.py datos.csv --x comentarios_por_1000
 python3 scripts/dentro_creador.py tiktok.jsonl --creadores @a,@b --min-dias 3   # duración y compartidos dentro de cada creador
+python3 scripts/estimulo.py video.mp4 --out x.json   # golpes visuales y de sonido por minuto (necesita numpy)
 python3 scripts/ciego.py --ids a,b --forense carpeta --salida ciego.txt --clave clave.json   # historias barajadas para calificar sin ver cifras
 ```
 

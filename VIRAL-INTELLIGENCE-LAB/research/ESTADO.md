@@ -23,6 +23,6 @@ Ciclo 4 (formato "menos yo"): YouTube "en mi pueblo todos menos yo roblox", "…
 Páginas fuera de la red permitida: atlascloud.ai, clippie.ai, knowyourmeme.com, virlo.ai (solo leídas por buscador).
 
 ## Siguiente ciclo (FOCO: "En mi pueblo todos… menos yo")
-1. El usuario pidió comparar sin piedad y una estructura para cualquier historia: hecho en E07 y `production/ESTRUCTURA_MADRE.md`, con guion de La cubeta v2. Animar la v2 si dice que sí.
+1. El usuario pidió comparar sin piedad y una estructura para cualquier historia: hecho en E07 y `production/ESTRUCTURA_MADRE.md`, con guion de La cubeta v2. La v2 ya está animada con el ritmo que pidió (E08). Falta su opinión.
 2. Otras dos reglas mexicanas para el mismo pueblo, revisando antes que no existan.
 3. No volver a buscar "la pieza mágica" en cortes, duración, coro, "menos yo", pista sembrada ni cadena causal: ya se midió. Lo que falta solo sale publicando.

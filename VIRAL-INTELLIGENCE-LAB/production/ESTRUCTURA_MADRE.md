@@ -26,6 +26,15 @@ Pasa solo si cumple las tres:
 3. **Cada escena cambia algo:** quién va ganando, qué tan grande es o qué sabemos.
 4. **Una frase para mandar.** Escríbela primero. Debe servir fuera del video: "yo ya aparté".
 
+## Ritmo (piso del formato, medido en E08)
+- **65 golpes visuales por minuto o más**: corte, acercamiento de golpe, sacudida, explosión o algo que cae. Uno cada 0.9 s.
+- Cada corte cambia de tamaño: general → cara → objeto muy de cerca. Nunca dos tomas iguales seguidas.
+- Explosión solo en los golpes de la historia, cada una más grande que la anterior.
+- Sonido en cada golpe, y música que se acelera con la pelea.
+- **Un respiro antes del remate:** casi sin música y tomas de 1.5 s. Se siente porque lo demás no para.
+- Destellos: menos de tres por segundo, por la gente sensible a la luz.
+- Se mide con `retention-pattern-analyzer/scripts/estimulo.py video.mp4 --out x.json`.
+
 ## Examen (con un no, se reescribe)
 - [ ] El problema propio empieza antes del segundo 14.
 - [ ] Ninguna escena se puede quitar sin que se rompa la siguiente.
@@ -57,5 +66,7 @@ En mi pueblo, si ___, ___. [Vecino 1] ___. [Vecino 2] ___. Pero hoy ___ me quit�
 | 47-52 | "Yo no me puedo ir", dijo. "Yo ya aparté." | Voltea la cubeta: **TOÑO** |
 | 52-55 | Mi tío apagó el motor. | Primer plano de la llave |
 | 55-60 | (sin voz) | Don Beto llega por fin con coche nuevo. En su lugar hay una cubeta. Sale el perro |
+
+**Ya animada:** `la_cubeta/la_cubeta_v2.mp4` (55 s, 84 golpes visuales por minuto).
 
 **Qué cambió:** el problema pasa del segundo 31 al 9 · lo causa la regla, no una visita · se va la búsqueda de banca, sombra y tamal, que era el mismo chiste tres veces · la pelea crece hasta una imagen imposible · la abuela decide, ya no la rescatan · hay una frase para mandar · termina en risa.

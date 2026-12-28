@@ -28,6 +28,7 @@ Estados: **viva** · **debilitada** · **caída** · **asociación** (hay relaci
 | H22 | Razón clara para mandarlo → más vistas | abierta (E07, rho +0.31, p=0.22) | Los compartidos reales sí acompañan (rho +0.72 en 57 videos) | Juzgarlo leyendo no basta |
 | H23 | Más cortes por minuto → más vistas | **descartada** | Primera muestra: rho +0.53, p=0.039 entre 13 pruebas | 38 videos nuevos: rho -0.08, p=0.63 |
 | H24 | Premisa sobre un tipo de persona → más vistas | sin apoyo (E07, p=0.35) | En @darkxhalls, los 6 más vistos de 18 | 216 títulos de otros canales |
+| H25 | **Más estímulo por segundo → más vistas** (idea del usuario) | como piso, sí; como ventaja entre rápidos, sin apoyo (E08, rho +0.10, p=0.45) | Los 6 más vistos: 65 a 111 golpes visuales por minuto | Los que fallan también lo tienen |
 
 ## Lo que casi nos engaña
 - **Edad.** Un video de hoy con 44 mil vistas no es un fracaso. Comparar siempre fecha.
