@@ -1,4 +1,4 @@
-# Diez formatos listos para producir
+# Once formatos listos para producir
 Puntaje de la rúbrica heurística (100). **Ordena por viabilidad, no predice vistas.** Reglas comunes al final.
 
 ## 1. Pueblo con regla absurda · 85
@@ -87,6 +87,16 @@ Puntaje de la rúbrica heurística (100). **Ordena por viabilidad, no predice vi
 - **Tiempo:** 30-45 s. **Edición:** entra en la segunda pregunta, no en el saludo. **Narración:** diálogo real.
 - **Visual:** billete en cuadro. **Sonido:** micrófono cercano.
 - **IA:** no. **Propia:** sí, con consentimiento para publicar y sin menores solos.
+
+## 11. Una frase, una toma, un objeto · 81 (el más barato)
+- **Dato que lo inspira:** 2.6 M de vistas y 69,300 compartidos con una toma de 17 s (`research/references/c3_forense.md`).
+- **Plantilla:** texto "Cuando [situación que todos conocen] pero [detalle que la rompe]" → actúas la situación con toda seriedad y escondes el objeto → lo revelas al 65-70 % → lo usas sin cambiar la cara.
+- **Hooks (texto):** Cuando te corren pero es viernes. · Cuando ya eres adulto pero nadie te vio. · Cuando tu mamá dice "ahorita vemos". · Cuando llega el recibo de la luz pero ya pagaste el gas. · Cuando el doctor te quitó el refresco.
+- **Premisas:** (a) sale de la oficina con su caja de cosas; adentro trae la carne asada. (b) Señor de traje mira a todos lados en la banqueta y pisa solo las líneas, sin tocar lo demás. (c) Hombre escondido detrás de la puerta con respiración agitada: está comiéndose un pepino con chile.
+- **Tiempo:** 12-18 s: 0-2 frase, 2-11 actuación, 11-13 revelación, 13-17 disfrute serio y corte.
+- **Edición:** ningún corte; cámara en mano que reacciona tarde a la revelación. **Narración:** ninguna.
+- **Visual:** mismo vestuario siempre, para que te reconozcan. **Sonido:** ambiente real o canción con licencia.
+- **IA:** no conviene; vive de la cara. **Propia:** tú, un celular y 20 minutos.
 
 ## Reglas de edición comunes
 1. Segundo 0: el acto ya está pasando y la voz ya empezó. Lo cumplen todos los narrados que se midieron; es requisito, no ventaja.

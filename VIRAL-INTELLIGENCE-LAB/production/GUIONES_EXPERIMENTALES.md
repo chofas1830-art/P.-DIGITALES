@@ -1,4 +1,4 @@
-# Guiones experimentales (5)
+# Guiones experimentales (6)
 Formato: `[inicio-fin] TIPO: texto`, en segundos. Revisados con `revisar_guion.py` y `originalidad.py`. Son apuestas para probar, no fórmulas garantizadas.
 
 ## G1. La vaca cebra (decisión absurda con mecanismo real, 72 s)
@@ -123,3 +123,12 @@ Prueba: H11. Un lugar real de tu ciudad, personajes propios. Sin voz: música y 
 [18-22] TEXTO: Etiqueta al que ya cayó
 [22-24] VISUAL: al lado, un bache bebé recién nacido con moñito.
 [0-24] SFX: mañanitas originales con tuba; murmullo de calle; aplauso al caer el coche.
+
+## G6. Ya eres adulto (una toma, 16 s)
+Prueba: H16. Sin voz y sin cortes. Es el más barato de todos.
+[0-2] VISUAL: señor de traje y portafolio sale de un edificio, serio, mira su reloj.
+[0-9] TEXTO: Cuando ya eres adulto pero nadie te está viendo
+[2-9] VISUAL: camina, se detiene, voltea a los dos lados con cara de negocio importante; se acomoda el saco.
+[9-13] VISUAL: cruza la banqueta pisando solo las líneas, con total concentración; la cámara baja tarde a los zapatos.
+[13-16] VISUAL: pasa alguien; él se endereza y revisa el celular. Se va la persona y él sigue brincando. Corte.
+[0-16] SFX: ambiente real de calle; nada de risas.

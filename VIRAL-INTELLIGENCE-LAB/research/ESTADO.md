@@ -12,14 +12,15 @@ Más canales leídos: @soylube1, @itsGoonimation, @TheNirvex, @Chillibloxii, @Be
 
 Ciclo 2: @eltrucoerareal, @FramemaniaTV, @HistoriaAbsurda01, @soytecuento, @StickmanStor-y, @strangebuttrueclips3000, @klanir.
 TikTok leídos: @soylube1, @cosasquepasanenmipueblo1, @mundo.pixar0, @mrbeast, @johnnellis (2), @ricksclips3000 (1). Sin videos: @ricksclips, @klanir, @simpywtf. Falla: @rollocriollo.
+Ciclo 3 TikTok: @arcangel_urbmx, @ciudadesrandomexico, @yoamotijuana, @alvarado_xx9, @neerfallen, @webcamsdemexico, @ai.fluffy3, @ricoanimationfan. Fallan: @ai_fusionfutur, @pinedraws.
 Hechos verificados para guiones: vaca cebra, riego contra helada, borbollón en bordo, Hamaguchi 1854, Mann Gulch 1949, ojos en vacas, burro guardián, Agloe.
 
-## Accesos (28-dic, 13:30 CDMX)
+## Accesos (28-dic, 13:29 CDMX)
 YouTube: listados y fichas sí; video completo intermitente. TikTok: perfiles, compartidos y video completo sí (algún video sale de otro host no permitido). Instagram y Facebook: piden sesión. Social Blade bloqueado. ViewStats y Playboard sin datos. Higgsfield: 0 créditos.
 
 ## Siguiente ciclo
-1. H11 (local → compartidos): buscar en TikTok 4 o más cuentas de ciudades con IA **sin** personajes famosos y otras de personajes famosos **sin** lugar. Regla antes de mirar.
-2. H14 (misma historia en dos redes): otro creador que publique lo mismo en TikTok y YouTube.
-3. H15 (rachas): quitar el efecto de la edad (usar solo videos de más de 30 días).
-4. Territorio D: descargar 2 retos de TikTok y medirlos completos.
-5. Recapturar velocidad. 6. Pasar el auditor por los documentos de producción.
+1. H16 (reconocer a alguien): 3 o más cuentas de humor de situación **no regional** y 3 más de personajes famosos. Regla antes de mirar.
+2. Territorio D: retos en TikTok; medir 2 completos y su tasa de compartidos.
+3. H14: otro creador con lo mismo en TikTok y YouTube.
+4. Recapturar velocidad (comparar contra la captura de las 13:17).
+5. Auditor sobre los documentos de producción.

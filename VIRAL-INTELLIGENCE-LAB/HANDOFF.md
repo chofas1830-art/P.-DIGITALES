@@ -1,6 +1,6 @@
 # HANDOFF: léeme primero
 
-> Todo el laboratorio en una página, para otro Claude o para ti. Actualizado: 28-dic-2026, ciclo 2 (13:30 CDMX). En progreso hasta las 19:00.
+> Todo el laboratorio en una página, para otro Claude o para ti. Actualizado: 28-dic-2026, ciclo 3 (13:29 CDMX). En progreso hasta las 19:00.
 
 ## En 60 segundos
 **Meta:** sacar recetas para videos cortos propios: "en mi pueblo…", historias increíbles, estilo Ricks Clips, retos. Baratos, repetibles, en español de México.
@@ -13,7 +13,8 @@
 | Los éxitos son pocos | 8.9 % de 1,349 videos llega a 10× la mediana de su canal | Media: muestra sesgada a virales |
 | Los éxitos vienen en racha | 16 de 32 canales con p<0.05; por azar serían 1 o 2 | Media: exploratoria |
 | La edición no los separa | Mismo creador y esqueleto: de 164 a 674 mil vistas; cortes, ritmo de voz y pausas no lo explican (n=9) | Media |
-| Lo local se comparte | @mundo.pixar0: 7.7 compartidos por mil vistas (hasta 65.8); @soylube1: 0.2 | Baja: una cuenta, con personajes famosos |
+| Lo local se comparte más | 6 de 6 cuentas locales nuevas (mediana 4.46 por mil vistas) arriba de la de personajes famosos (1.21); prueba escrita antes | Baja: solo una cuenta de comparación |
+| Una toma con celular basta | @alvarado_xx9: 17 s, sin cortes ni diálogo, 2.6 M de vistas y 69,300 compartidos | Dato, un video |
 | Copiar no sirve | Mismo título: 20 M en el original, de 2.6 a 26 mil en copias | Baja: pocos casos |
 | Canales chicos sí explotan | @Rollocriollo-m4f (34.6 mil subs) 7.5 M; @soylube1 (9.7 mil) 4.8 M | Dato |
 
@@ -22,25 +23,25 @@
 **Riesgo:** desde el 1-oct-2026 YouTube baja el alcance de Shorts resubidos o agregados (leído en buscador). Material propio y historias distintas, no plantilla con otro objeto.
 
 ## Qué producir ya
-Orden: G5 bache → G4 abuela → G2 boda → G3 kilo → G1 vaca. Luego `production/PLAN_7_DIAS.md`.
+Orden: G6 una toma (20 min, celular) → G5 bache → G4 abuela → G2 boda → G3 kilo → G1 vaca. Luego `production/PLAN_7_DIAS.md`.
 
 | Quiero… | Archivo |
 |---|---|
 | Guiones con tiempos | `production/GUIONES_EXPERIMENTALES.md` |
-| 10 formatos completos (IA y celular) | `production/FORMATOS_COMPLETOS.md` |
+| 11 formatos completos (IA y celular) | `production/FORMATOS_COMPLETOS.md` |
 | 5 estructuras | `production/FORMULAS_NARRATIVAS.md` |
 | 30 hooks · 15 ideas | `production/BANCO_DE_HOOKS.md` · `production/IDEAS_ORIGINALES.md` |
-| 13 videos medidos completos | `research/references/c2_forense.md` |
+| 15 videos medidos completos | `research/references/c2_forense.md` · `c3_forense.md` |
 | Hipótesis, a favor y en contra | `research/HIPOTESIS_Y_APRENDIZAJES.md` |
-| Experimentos E01 a E05 | `research/experiments/` |
-| 84 videos con fuente y hora | `research/database/DATABASE_VIDEOS.csv` |
+| Experimentos E01 a E06 | `research/experiments/` |
+| 93 videos con fuente y hora | `research/database/DATABASE_VIDEOS.csv` |
 | Qué ya se buscó y qué sigue | `research/ESTADO.md` |
 
 ## Herramientas que funcionan (pruebas de las 10 skills: `.claude/skills/pruebas.sh <python del venv>`)
-`shorts_publicos.py` listados de YouTube · `tiktok_publico.py` perfiles de TikTok con compartidos y guardados · `ficha_publica.py` cifras exactas · `velocidad.py` vistas por hora · `rachas.py` tasa de éxito · `forense.py` cortes, voz y audio · `patrones.py` contraste con p · `revisar_guion.py`, `revisar_hooks.py`, `originalidad.py`.
+`shorts_publicos.py` listados de YouTube · `tiktok_publico.py` perfiles de TikTok con compartidos y guardados · `ficha_publica.py` cifras exactas · `velocidad.py` vistas por hora · `rachas.py` tasa de éxito · `compartidos.py` compartidos por cuenta · `forense.py` cortes, voz y audio · `patrones.py` contraste con p · `revisar_guion.py`, `revisar_hooks.py`, `originalidad.py`.
 
 ## Trampas
-- YouTube pide verificación por volumen: pocas peticiones; si aparece, parar. No esquivar. TikTok sí entregó 11 de 12 videos completos.
+- YouTube pide verificación por volumen: pocas peticiones; si aparece, parar. No esquivar. TikTok sí entregó 13 de 15 videos completos.
 - Instagram y Facebook piden iniciar sesión: **sin datos de esas dos redes**. Social Blade bloquea.
 - Retención no es pública: solo se sabrá publicando.
 - Fotos, videos y transcripciones ajenas no van a git.

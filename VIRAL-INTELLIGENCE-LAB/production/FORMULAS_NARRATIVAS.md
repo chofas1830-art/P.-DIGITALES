@@ -32,3 +32,7 @@ Llenado: `Gana [premio] quien [acción simple] sin [restricción]`. El resultado
 4 o 5 planos de 4-5 s, cámara casi fija. Cada plano = lugar real con letrero legible + personaje propio haciendo lo típico de ahí. Último plano: comida o reunión.
 Llenado: `[personaje imposible] haciendo [costumbre local] en [esquina exacta]`.
 **Por qué importa:** es la que más se comparte en la muestra, 65.8 por cada mil vistas contra 0.6 del mejor storytime.
+
+## Extra. Una frase, una toma, un objeto (12-18 s, sin voz) · 1 completo (2.6 M, 69,300 compartidos)
+Texto con situación conocida (0-2) → cuerpo que la cumple en serio (2-11) → objeto que la rompe (11-13) → lo disfruta sin cambiar la cara (13-17).
+Llenado: `Cuando [situación] pero [detalle]`.
