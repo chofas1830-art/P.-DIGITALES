@@ -1,5 +1,5 @@
 # Guiones experimentales (6)
-Formato: `[inicio-fin] TIPO: texto`, en segundos. Revisados con `revisar_guion.py` y `originalidad.py`. Son apuestas para probar, no fórmulas garantizadas.
+Formato: `[inicio-fin] TIPO: texto`, en segundos. Revisados con `revisar_guion.py` y `originalidad.py`. **Todos se producen con IA o animación generada.** Son apuestas para probar, no fórmulas garantizadas.
 
 ## G1. La vaca cebra (decisión absurda con mecanismo real, 72 s)
 Prueba: H11/H13. Hecho real: [estudio en PLOS ONE, 2019](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6776349/), seis vacas, alrededor de la mitad de moscas. Los personajes son ficción.
@@ -90,27 +90,27 @@ Prueba: H13 (problema humano reconocible). El truco es comprobable en casa: pesa
 [59-66] VOZ: Don Rigo se sube a su propia báscula. Marca veinte kilos de más. Y ella: ¿quién se encogió, Rigo?
 [59-66] VISUAL: aguja dando la vuelta; primer plano de Meche; corte directo al azúcar cayendo (bucle).
 
-## G4. La abuela no se ríe (reto grabado, 50 s)
-Prueba: H3/H12 con grabación propia. **Lo que pase manda:** no se finge el resultado; el guion solo fija reglas y cortes.
-[0-4] VOZ: Quinientos pesos a quien haga reír a mi abuela. Nadie ha podido.
-[0-4] VISUAL: abuela seria al centro, cinco billetes en la mesa, familia en fila.
-[4-9] VOZ: Treinta segundos, sin tocarla. Y por cada fallo, ella se queda cien.
-[4-9] TEXTO: 30 s · sin tocar · cada fallo = $100 para ella
-[4-9] VISUAL: cronómetro grande de cocina.
-[9-15] VOZ: Primero mi primo, el payasito de la familia. Cien para la abuela.
-[9-15] VISUAL: mejor segundo del intento; abuela toma el billete sin mirar.
-[15-21] VOZ: Mi papá saca el baile de su boda. Otros cien.
-[15-21] VISUAL: baile; plano corto de la abuela.
-[21-27] VOZ: El vecino trae un chiste escrito. Ella le corrige una palabra.
-[21-27] VISUAL: hoja, dedo señalando.
-[27-32] VOZ: Quedan doscientos. Falta mi hermanita.
-[27-32] VISUAL: niña caminando hacia la silla; familia en silencio.
-[32-39] VOZ: No dice nada. Le pone sus propios lentes al perro.
-[32-39] VISUAL: perro con lentes; labios de la abuela apretados.
-[39-43] VOZ: Tres. Dos. Uno.
-[39-43] VISUAL: cronómetro y cara, corte alternado.
-[43-50] VOZ: Ella dice que no se rió. Tú júzgalo, porque aquí ya nos peleamos.
-[43-50] VISUAL: repetición en cámara lenta de la comisura. Corte antes de resolver.
+## G4. Cien mil cobijas contra un frente frío (multitud contra uno, 46 s)
+Prueba: H17 (dejar que el público elija da comentarios). Hecho con un solo modelo 3D repetido.
+[0-4] VOZ: Cien mil cobijas de tigre contra el peor frente frío del año.
+[0-4] VISUAL: valle cubierto de cobijas paradas como ejército; ojitos entre el pelo.
+[4-9] VOZ: Atacan con todo. ¡A tapar! El frío ni se despeina.
+[4-9] VISUAL: ola de cobijas; un gigante de hielo bosteza y las congela en fila.
+[4-9] TEXTO: 100,000 → 62,000
+[9-15] VOZ: Quedan sesenta mil, tiesas como tortilla de antier. El gigante sopla otra vez.
+[9-15] VISUAL: contador bajando; cobijas congeladas cayendo como dominó.
+[15-21] VOZ: Entonces habla la más chiquita, la que huele a casa de la abuela.
+[15-21] VISUAL: cobijita remendada se abre paso; silencio.
+[21-26] VOZ: Dice: no hay que pelear. Hay que darle caldito.
+[21-26] VISUAL: olla humeante enorme que sube cargada por miles.
+[26-32] VOZ: El gigante prueba. Se le escurre un moco. Y empieza a sudar.
+[26-32] VISUAL: primer plano de la ceja derritiéndose.
+[32-37] VOZ: ¡Se durmió! Lo tapan entre todas. Ganaron.
+[32-37] VISUAL: gigante arropado; toma aérea de tigres por todo el valle.
+[37-42] VOZ: Pero atrás del cerro despierta su mamá. Y ella no toma caldo.
+[37-42] VISUAL: sombra que tapa la luna; las cobijas voltean juntas.
+[42-46] VOZ: ¿A quién mandamos? El comentario más votado pelea mañana.
+[42-46] VISUAL: silla vacía con reflector entre las cobijas.
 
 ## G5. El bache cumple años (mundo local sin narración, 24 s)
 Prueba: H11. Un lugar real de tu ciudad, personajes propios. Sin voz: música y letreros.
@@ -124,11 +124,15 @@ Prueba: H11. Un lugar real de tu ciudad, personajes propios. Sin voz: música y 
 [22-24] VISUAL: al lado, un bache bebé recién nacido con moñito.
 [0-24] SFX: mañanitas originales con tuba; murmullo de calle; aplauso al caer el coche.
 
-## G6. Ya eres adulto (una toma, 16 s)
-Prueba: H16. Sin voz y sin cortes. Es el más barato de todos.
-[0-2] VISUAL: señor de traje y portafolio sale de un edificio, serio, mira su reloj.
-[0-9] TEXTO: Cuando ya eres adulto pero nadie te está viendo
-[2-9] VISUAL: camina, se detiene, voltea a los dos lados con cara de negocio importante; se acomoda el saco.
-[9-13] VISUAL: cruza la banqueta pisando solo las líneas, con total concentración; la cámara baja tarde a los zapatos.
-[13-16] VISUAL: pasa alguien; él se endereza y revisa el celular. Se va la persona y él sigue brincando. Corte.
-[0-16] SFX: ambiente real de calle; nada de risas.
+## G6. Llegaron los ovnis y doña Cuca (la señora que no se inmuta, 16 s)
+Prueba: H16 con IA realista. Dos tomas de 8 s. Etiqueta visible de IA; canal de noticias inventado.
+[0-3] VOZ: ¡En vivo! ¡La nave acaba de aterrizar en la colonia!
+[0-4] VISUAL: reportera despeinada en una calle de noche; luz verde detrás; doña Cuca con mandil a su lado.
+[0-16] TEXTO: Ya llegaron los ovnis
+[3-5] VOZ: Señora, ¿no le da miedo?
+[4-8] VISUAL: al fondo un perro sube flotando por la luz; nadie lo menciona.
+[5-8] VOZ: Miedo me da el gas, mija, dejé los frijoles.
+[8-11] VISUAL: baja un marciano y se forma detrás de ella con un plato.
+[8-11] VOZ: ¿Y qué cree que quieran de nosotros?
+[11-16] VISUAL: doña Cuca lo mira de arriba abajo; atrás ya hay fila de marcianos; le acomoda el cuello a uno.
+[11-16] VOZ: Pues cenar. Pero les falta suéter a todos.

@@ -20,6 +20,7 @@ Estados: **viva** · **debilitada** · **caída** · **asociación** (hay relaci
 | H14 | **La elección de historia pesa más que la edición o la suerte de una plataforma** | viva, la mejor sostenida | E03: los mismos 8 videos en TikTok y YouTube, rho 0.83 (p=0.008); ninguna medida de edición acompaña a las vistas (n=9) | Un solo creador; falta otro que publique lo mismo en dos redes |
 | H15 | **Los éxitos son pocos y vienen en racha** | viva, medida en 32 canales | E05: 8.9 % llega a 10× la mediana; racha con p<0.05 en 16 de 32 canales | Exploratorio; edad, moda y empuje del canal pueden explicar la racha |
 | H16 | **Reconocer a alguien → compartidos.** Lo que se manda es "así eres tú", no el lugar | nueva | @alvarado_xx9: 14.79 por mil, el doble que @yoamotijuana; dentro de lo local va de 1.35 a 14.79 | Una cuenta; falta humor de situación no regional |
+| H17 | **Dejar que el público elija al siguiente rival → comentarios** | nueva, candidata para IA | @eldato_of: parte 2 con 17.5 comentarios por mil vistas; parte 1, 2.8; otro duelo, 11.4 | Un canal, videos de 1 a 3 días; falta un duelo sin pregunta final del mismo canal |
 
 ## Lo que casi nos engaña
 - **Edad.** Un video de hoy con 44 mil vistas no es un fracaso. Comparar siempre fecha.
@@ -40,3 +41,5 @@ Estados: **viva** · **debilitada** · **caída** · **asociación** (hay relaci
 | 13:26 | La estrategia pasa de "encontrar la fórmula" a "probar muchas historias con un esqueleto fijo y seguir rápido la que pegue" | E03 y E05 |
 | 13:28 | H11 sube a apoyo débil; nace H16 | E06 pre-registrado: 4.46 contra 1.21 compartidos por mil, pero contra una sola cuenta útil de personajes famosos |
 | 13:29 | H15 se sostiene a medias al controlar edad | Solo videos de más de 30 días: racha positiva en 7 de 9 cuentas de TikTok, p<0.05 en 4 (una publica en lotes) |
+| 13:33 | El alcance se limita a videos hechos con IA o animación; salen los formatos grabados | Corrección del usuario |
+| 13:33 | Entran cuatro formatos de IA: multitud contra uno, frase al extremo, señora que no se inmuta, física imposible | Capturas de @eldato_of, @MonitosExagerados e @Irvinggg_IA |

@@ -17,10 +17,11 @@ Hechos verificados para guiones: vaca cebra, riego contra helada, borbollón en 
 
 ## Accesos (28-dic, 13:29 CDMX)
 YouTube: listados y fichas sí; video completo intermitente. TikTok: perfiles, compartidos y video completo sí (algún video sale de otro host no permitido). Instagram y Facebook: piden sesión. Social Blade bloqueado. ViewStats y Playboard sin datos. Higgsfield: 0 créditos.
+Ciclo 3 YouTube (IA): @eldato_of, @MonitosExagerados, @jacartoonstudio, @Irvinggg_IA, @Elmemeitor-mx. Consultas: "abuela mexicana ia veo3 comedia", "comedia mexicana hecha con inteligencia artificial", "historia animada con ia pueblo mexicano" (0), "mexican ai comedy animation veo".
 
-## Siguiente ciclo
-1. H16 (reconocer a alguien): 3 o más cuentas de humor de situación **no regional** y 3 más de personajes famosos. Regla antes de mirar.
-2. Territorio D: retos en TikTok; medir 2 completos y su tasa de compartidos.
-3. H14: otro creador con lo mismo en TikTok y YouTube.
-4. Recapturar velocidad (comparar contra la captura de las 13:17).
-5. Auditor sobre los documentos de producción.
+## Siguiente ciclo (SOLO videos hechos con IA o animación)
+1. Capturar otra vez @eldato_of para medir vistas por hora de los duelos y ver si H17 aguanta (con pregunta final contra sin pregunta, mismo canal).
+2. Buscar más canales de "100.000 X contra Y" en español e inglés: ¿moda de un canal o formato?
+3. Tutoriales de cómo se hacen esos duelos (herramientas, costo).
+4. Un duelo completo si YouTube lo permite; hoy pidió verificación a las 13:32.
+5. H14 con otro creador de animación en TikTok y YouTube.

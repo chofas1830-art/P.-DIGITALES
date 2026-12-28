@@ -24,15 +24,15 @@ Llenado: `En mi pueblo, [acto normal] significa [consecuencia desproporcionada]`
 Trampa a la vista (0-6) → el tramposo repite su excusa y la excusa crece tres veces (6-30) → la víctima deja de gritar y espera (30-42) → un objeto cotidiano lo delata (42-55) → "esta trampa existe" + cómo detectarla (55-62) → devuelve todo (62-68) → la excusa regresa como burla (68-75).
 Llenado: `[vendedor] jura [mentira]. [Víctima] saca [objeto que no miente]`.
 
-## 4. Reto que se entiende sin sonido (30-50 s) · fotogramas de 4 casos (5.5 a 118.7 M)
-Regla y premio en un cuadro (0-4) → límite de tiempo visible (4-9) → fallos de lo obvio a lo raro (9-27) → último intento del menos probable (27-39) → conteo (39-43) → resultado dudoso o repetición que divide opiniones (43-50).
-Llenado: `Gana [premio] quien [acción simple] sin [restricción]`. El resultado no se finge.
+## 4. Cien mil contra uno (35-50 s, IA o 3D) · 4 fotogramas de 3 casos (1.0 a 3.2 M en 1 a 3 días)
+Multitud idéntica en toma aérea (0-4) → el rival la barre y el contador baja (4-15) → la más chiquita tiene otra idea (15-26) → funciona de forma ridícula (26-37) → despierta algo peor (37-42) → el público elige quién sigue (42-46).
+Llenado: `[número enorme] de [cosa cotidiana] contra [enemigo cotidiano]`. La pregunta final debe usarse de verdad en la parte 2.
 
 ## 5. Mi ciudad con un intruso imposible (15-25 s, sin voz) · 1 completo (94 mil vistas, 6,190 compartidos)
 4 o 5 planos de 4-5 s, cámara casi fija. Cada plano = lugar real con letrero legible + personaje propio haciendo lo típico de ahí. Último plano: comida o reunión.
 Llenado: `[personaje imposible] haciendo [costumbre local] en [esquina exacta]`.
 **Por qué importa:** es la que más se comparte en la muestra, 65.8 por cada mil vistas contra 0.6 del mejor storytime.
 
-## Extra. Una frase, una toma, un objeto (12-18 s, sin voz) · 1 completo (2.6 M, 69,300 compartidos)
-Texto con situación conocida (0-2) → cuerpo que la cumple en serio (2-11) → objeto que la rompe (11-13) → lo disfruta sin cambiar la cara (13-17).
-Llenado: `Cuando [situación] pero [detalle]`.
+## Extra. La señora que no se inmuta (8-16 s, IA realista) · 4 fotogramas de 1 caso (14.7 M)
+Reportera alarmada → señora tranquila → lo imposible pasa detrás → respuesta doméstica → pasa algo peor y se queja de un detalle.
+Llenado: `[catástrofe imposible] + [pendiente de la casa]`.

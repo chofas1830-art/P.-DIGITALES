@@ -1,6 +1,6 @@
 # HANDOFF: léeme primero
 
-> Todo el laboratorio en una página, para otro Claude o para ti. Actualizado: 28-dic-2026, ciclo 3 (13:29 CDMX). En progreso hasta las 19:00.
+> Todo el laboratorio en una página, para otro Claude o para ti. Actualizado: 28-dic-2026, ciclo 3 (13:33 CDMX). En progreso hasta las 19:00.
 
 ## En 60 segundos
 **Meta:** sacar recetas para videos cortos propios: "en mi pueblo…", historias increíbles, estilo Ricks Clips, retos. Baratos, repetibles, en español de México.
@@ -14,7 +14,8 @@
 | Los éxitos vienen en racha | 16 de 32 canales con p<0.05; por azar serían 1 o 2 | Media: exploratoria |
 | La edición no los separa | Mismo creador y esqueleto: de 164 a 674 mil vistas; cortes, ritmo de voz y pausas no lo explican (n=9) | Media |
 | Lo local se comparte más | 6 de 6 cuentas locales nuevas (mediana 4.46 por mil vistas) arriba de la de personajes famosos (1.21); prueba escrita antes | Baja: solo una cuenta de comparación |
-| Una toma con celular basta | @alvarado_xx9: 17 s, sin cortes ni diálogo, 2.6 M de vistas y 69,300 compartidos | Dato, un video |
+| Multitud contra uno está subiendo | @eldato_of: 3.18 M en 2 días; parte 2 con 18,304 comentarios en 1.05 M de vistas | Dato, un canal |
+| Comedia mexicana con IA realista | @Irvinggg_IA: 14.7 M (señora en el huracán), 9.98 M y 9.57 M; su mediana es 9,100 | Dato, un canal |
 | Copiar no sirve | Mismo título: 20 M en el original, de 2.6 a 26 mil en copias | Baja: pocos casos |
 | Canales chicos sí explotan | @Rollocriollo-m4f (34.6 mil subs) 7.5 M; @soylube1 (9.7 mil) 4.8 M | Dato |
 
@@ -23,18 +24,18 @@
 **Riesgo:** desde el 1-oct-2026 YouTube baja el alcance de Shorts resubidos o agregados (leído en buscador). Material propio y historias distintas, no plantilla con otro objeto.
 
 ## Qué producir ya
-Orden: G6 una toma (20 min, celular) → G5 bache → G4 abuela → G2 boda → G3 kilo → G1 vaca. Luego `production/PLAN_7_DIAS.md`.
+**Alcance: solo videos hechos con IA o animación.** Orden: G6 ovnis (2 tomas) → G5 bache → G4 cobijas → G2 boda → G3 kilo → G1 vaca. Luego `production/PLAN_7_DIAS.md`.
 
 | Quiero… | Archivo |
 |---|---|
 | Guiones con tiempos | `production/GUIONES_EXPERIMENTALES.md` |
-| 11 formatos completos (IA y celular) | `production/FORMATOS_COMPLETOS.md` |
+| 10 formatos completos para IA | `production/FORMATOS_COMPLETOS.md` |
 | 5 estructuras | `production/FORMULAS_NARRATIVAS.md` |
 | 30 hooks · 15 ideas | `production/BANCO_DE_HOOKS.md` · `production/IDEAS_ORIGINALES.md` |
 | 15 videos medidos completos | `research/references/c2_forense.md` · `c3_forense.md` |
 | Hipótesis, a favor y en contra | `research/HIPOTESIS_Y_APRENDIZAJES.md` |
 | Experimentos E01 a E06 | `research/experiments/` |
-| 93 videos con fuente y hora | `research/database/DATABASE_VIDEOS.csv` |
+| 105 videos con fuente y hora | `research/database/DATABASE_VIDEOS.csv` |
 | Qué ya se buscó y qué sigue | `research/ESTADO.md` |
 
 ## Herramientas que funcionan (pruebas de las 10 skills: `.claude/skills/pruebas.sh <python del venv>`)

@@ -3,6 +3,7 @@
 Descubre estructuras reproducibles de video corto y las convierte en formatos originales en español de México. **Empieza por `HANDOFF.md`.**
 
 ## Reglas
+- **Alcance: solo videos hechos con IA o animación generada.** Nada de proponer grabaciones con celular ni actores. Un video grabado puede servir para aprender un mecanismo, nunca como formato propuesto.
 - Etiqueta todo: DATO (medido, con fuente y hora), OBSERVACIÓN (visto en fotogramas), HIPÓTESIS, o CAUSA (solo tras experimento propio).
 - Nunca inventes cifras; vacío = no se pudo ver.
 - No evites verificaciones anti-bot, inicios de sesión ni pagos. Si YouTube pide verificación, detente y prueba otro día.

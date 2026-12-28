@@ -27,19 +27,19 @@ Todos pasan `revisar_hooks.py` (se dicen en 5 s o menos, sin relleno, sin pareci
 19. El jefe firmó su trabajo. Ella había dejado una trampa en la página nueve.
 20. Le vendieron un coche "de una viejita". Buscó a la viejita.
 
-## Reto (21-26)
-21. Quinientos pesos a quien haga reír a mi abuela. Nadie ha podido.
-22. El último que suelte la piñata se queda con lo de adentro.
-23. Cien pesos por minuto sin decir "este". Empieza ya.
-24. Si la tortilla toca el piso, pierde toda la familia.
-25. Un albañil contra tres del gimnasio, y el costal no perdona.
-26. Cinco vecinos, una sola sombra y cuarenta grados.
+## Multitud contra uno y frases al extremo (21-25)
+21. Cien mil cobijas de tigre contra el peor frente frío del año.
+22. Cincuenta mil chanclas contra un solo mosquito.
+23. Diez mil señoras de la tanda contra un moroso.
+24. Dijo "yo invito" en una mesa de quince.
+25. Nunca le digas "lo que sea" a quien va a cocinar.
 
-## Mundo local y ranking (27-30)
+## Señora que no se inmuta, mundo local y qué pasaría si (26-30)
+26. Llegaron los ovnis, y doña Cuca tiene comida en la lumbre.
 27. El bache de mi calle cumplió seis años, y le hicimos fiesta.
 28. Un alebrije perdió el último camión en el centro de mi ciudad.
 29. Si reconoces esta esquina, ya sabes por qué está corriendo.
-30. Ponle calificación a mi salsa, pero el cinco ya está ocupado.
+30. ¿Y si cada mentira pesara un kilo?
 
 ## Cómo escribir más
 1. Una frase, una persona, un verbo físico. Nada de "¿sabías que…?".
