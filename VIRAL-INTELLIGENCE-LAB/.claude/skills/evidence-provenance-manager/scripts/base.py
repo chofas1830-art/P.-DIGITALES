@@ -29,7 +29,9 @@ def construir(a):
         for l in open(p, encoding="utf-8"):
             d = json.loads(l)
             if d.get("error") or not d.get("id"): continue
-            if "like_count" in d and "vistas_ficha" in d: F[d["id"]] = d
+            if "like_count" in d and "vistas_ficha" in d:
+                F[d["id"]] = d
+                if d.get("plataforma") == "TikTok": L.setdefault(d["id"], []).append(d)
             else:
                 L.setdefault(d["id"], []).append(d)
                 if d.get("subs_texto") and "/@" in d.get("fuente", ""): seg[d["fuente"].split("/")[3].lower()] = subs(d["subs_texto"])
@@ -45,9 +47,11 @@ def construir(a):
         edad = max(1, (datetime.date.fromisoformat(cap[:10]) - datetime.date.fromisoformat(fp)).days) if fp and cap else None
         s = seg.get((f.get("uploader_id") or "").lower()); lk, co = f.get("like_count"), f.get("comment_count")
         canal = next((x for x in ls if "/@" in x.get("fuente", "")), {})
-        filas.append({"id": i, "url": f"https://www.youtube.com/shorts/{i}", "creador": f.get("uploader_id") or "", "plataforma": "YouTube Shorts",
+        tt = f.get("plataforma") == "TikTok"
+        if tt: canal = f
+        filas.append({"id": i, "url": f["url"] if tt else f"https://www.youtube.com/shorts/{i}", "creador": f.get("uploader_id") or "", "plataforma": "TikTok" if tt else "YouTube Shorts",
             "territorio": terr, "fecha_publicacion": fp or "", "duracion_s": next((x["duration"] for x in ls if x.get("duration")), ""), "vistas": v, "me_gusta": lk,
-            "comentarios": co, "compartidos": "", "seguidores": s, "titulo": next((x["title"] for x in ls if x.get("title")), ""), "edad_dias": edad,
+            "comentarios": co, "compartidos": f.get("compartidos") if tt else "", "seguidores": s, "titulo": next((x["title"] for x in ls if x.get("title")), ""), "edad_dias": edad,
             "vistas_por_dia": round(v / edad) if v and edad else None, "tasa_me_gusta_pct": round(100 * lk / v, 2) if v and lk is not None else None,
             "comentarios_por_1000": round(1000 * co / v, 2) if v and co is not None else None, "vistas_por_seguidor": round(v / s, 1) if v and s else None,
             "multiplo_canal": canal.get("multiplo"), "nivel": nivel(v), "formato": n.get("formato", ""), "estructura": n.get("estructura", ""),

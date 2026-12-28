@@ -12,8 +12,10 @@ Estados: **viva** · **debilitada** · **caída** · **asociación** (hay relaci
 | H6 | Cortar rápido es necesario | **debilitada** | Dos éxitos opuestos: 9.3 cortes/min (38 M) y 49.6 (6.8 M) | n=2 |
 | H7 | La regla absurda + víctima + trampa a la regla sostiene "En mi pueblo" | viva | @Rollocriollo-m4f: 34.6 mil subs, 2 videos >6.8 M en una semana | Mismo formato y canal con mediana de 82 mil: el formato no basta |
 | H8 | Explicar al final (premio) retiene más que explicar al principio | viva | "Ancient Jar" explica el mecanismo solo en el último cuarto; los dos peores videos maduros de la era nueva (186 y 353 mil) tienen títulos de explicación directa | A/B propio con el mismo tema |
-| H9 | **Decisión que parece estúpida** ("Vendió su última agua… para comprar una malla") da más vistas que preguntar "¿por qué…?" | viva, candidata principal | @soylube1, 47 Shorts: mediana 11 mil contra 1.6 mil (6.9×, p=0.0002); los 6 videos de más de 390 mil tienen esa forma | Que no aparezca en otros canales. Confusores: la regla se escribió después de ver los títulos y el canal cambió de formato con el tiempo |
+| H9 | **Decisión que parece estúpida** ("Vendió su última agua… para comprar una malla") da más vistas que preguntar "¿por qué…?" | **debilitada (E02)**: no se replica fuera de @soylube1 | @soylube1, 47 Shorts: mediana 11 mil contra 1.6 mil (6.9×, p=0.0002); los 6 videos de más de 390 mil tienen esa forma | Que no aparezca en otros canales. Confusores: la regla se escribió después de ver los títulos y el canal cambió de formato con el tiempo |
 | H10 | El auge de un "En mi pueblo" dura días, no meses | viva | Medido: 7.48 M con +0.15 %/h al día 5; 6.83 M con +0.13 %/h al día 6 | Seguir capturando; 16 min entre capturas es poco |
+| H11 | **Lugar real y reconocible → compartidos.** Mostrar algo fantástico en un sitio que la gente conoce hace que lo mande a los suyos | viva, candidata principal | TikTok @mundo.pixar0 (Xalapa): mediana 7.66 compartidos por 1,000 vistas, hasta 65.8; @cosasquepasanenmipueblo1 2.04; @soylube1 0.17 | Una sola cuenta y usa personajes de estudios, que pueden ser la causa. Falta: mismo lugar sin personajes famosos, y personajes famosos sin lugar |
+| H12 | En una misma cuenta, más compartidos por vista acompaña a más vistas | mixta | Spearman: @mundo.pixar0 +0.83 (n=15), @soylube1 +0.71 (n=8), @mrbeast +0.65 (n=40) | @cosasquepasanenmipueblo1 −0.19 (n=40). La dirección causal no se puede saber con esto |
 
 ## Lo que casi nos engaña
 - **Edad.** Un video de hoy con 44 mil vistas no es un fracaso. Comparar siempre fecha.
@@ -28,3 +30,5 @@ Estados: **viva** · **debilitada** · **caída** · **asociación** (hay relaci
 | 13:03 | H6 debilitada | Primeras dos mediciones con video completo |
 | 13:09 | Se agrega medición propia de velocidad (vistas por hora entre capturas) | Social Blade bloquea y ViewStats no carga datos desde aquí |
 | 13:11 | Nace H9 | Orden cronológico de @soylube1: preguntas en ~1.6 mil, decisiones absurdas hasta 4.8 M |
+| 13:15 | H9 baja de candidata principal a recurso de escritura | E02 pre-registrado y a ciegas: percentil 0.49 contra 0.50, p=0.97 en 8 canales |
+| 13:18 | TikTok entra a la base con compartidos y guardados; nacen H11 y H12 | Perfiles públicos legibles; YouTube no publica compartidos |
