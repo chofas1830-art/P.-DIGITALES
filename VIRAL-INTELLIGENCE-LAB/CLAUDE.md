@@ -3,6 +3,7 @@
 Descubre estructuras reproducibles de video corto y las convierte en formatos originales en español de México. **Empieza por `HANDOFF.md`.**
 
 ## Reglas
+- **Foco: el formato "En mi pueblo todos… menos yo"** con muñecos 3D de bloques. Todo ciclo sirve a entenderlo mejor o a producir nuestra versión (`production/EN_MI_PUEBLO.md`). Lo demás es secundario.
 - **Alcance: solo videos hechos con IA o animación generada.** Nada de proponer grabaciones con celular ni actores. Un video grabado puede servir para aprender un mecanismo, nunca como formato propuesto.
 - Etiqueta todo: DATO (medido, con fuente y hora), OBSERVACIÓN (visto en fotogramas), HIPÓTESIS, o CAUSA (solo tras experimento propio).
 - Nunca inventes cifras; vacío = no se pudo ver.

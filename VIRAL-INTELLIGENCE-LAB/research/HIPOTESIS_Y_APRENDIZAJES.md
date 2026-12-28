@@ -21,6 +21,8 @@ Estados: **viva** · **debilitada** · **caída** · **asociación** (hay relaci
 | H15 | **Los éxitos son pocos y vienen en racha** | viva, medida en 32 canales | E05: 8.9 % llega a 10× la mediana; racha con p<0.05 en 16 de 32 canales | Exploratorio; edad, moda y empuje del canal pueden explicar la racha |
 | H16 | **Reconocer a alguien → compartidos.** Lo que se manda es "así eres tú", no el lugar | nueva | @alvarado_xx9: 14.79 por mil, el doble que @yoamotijuana; dentro de lo local va de 1.35 a 14.79 | Una cuenta; falta humor de situación no regional |
 | H17 | **Dejar que el público elija al siguiente rival → comentarios** | nueva, candidata para IA | @eldato_of: parte 2 con 17.5 comentarios por mil vistas; parte 1, 2.8; otro duelo, 11.4 | Un canal, videos de 1 a 3 días; falta un duelo sin pregunta final del mismo canal |
+| H18 | **Pista sembrada que regresa en el final → más vistas en "menos yo"** | nueva | Gelo (4.7 M), árbol de exámenes (2.4 M), casa que crece (1.4 M) | Muestra casi toda de éxitos; faltan fracasos completos |
+| H19 | **El coro "huss" sube las vistas** | descartada por ahora | Está en varios éxitos | 33 títulos con coro contra 64 sin coro: misma media logarítmica, p = 0.99 |
 
 ## Lo que casi nos engaña
 - **Edad.** Un video de hoy con 44 mil vistas no es un fracaso. Comparar siempre fecha.
@@ -43,3 +45,4 @@ Estados: **viva** · **debilitada** · **caída** · **asociación** (hay relaci
 | 13:29 | H15 se sostiene a medias al controlar edad | Solo videos de más de 30 días: racha positiva en 7 de 9 cuentas de TikTok, p<0.05 en 4 (una publica en lotes) |
 | 13:33 | El alcance se limita a videos hechos con IA o animación; salen los formatos grabados | Corrección del usuario |
 | 13:33 | Entran cuatro formatos de IA: multitud contra uno, frase al extremo, señora que no se inmuta, física imposible | Capturas de @eldato_of, @MonitosExagerados e @Irvinggg_IA |
+| 14:00 | Foco en "En mi pueblo todos… menos yo"; se descarta la regla del apodo por existir con 1.55 M y el mismo giro | Mensaje del usuario y captura de @GoopyBloxx |

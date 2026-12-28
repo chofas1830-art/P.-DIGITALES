@@ -19,9 +19,11 @@ Hechos verificados para guiones: vaca cebra, riego contra helada, borbollón en 
 YouTube: listados y fichas sí; video completo intermitente. TikTok: perfiles, compartidos y video completo sí (algún video sale de otro host no permitido). Instagram y Facebook: piden sesión. Social Blade bloqueado. ViewStats y Playboard sin datos. Higgsfield: 0 créditos.
 Ciclo 3 YouTube (IA): @eldato_of, @MonitosExagerados, @jacartoonstudio, @Irvinggg_IA, @Elmemeitor-mx. Consultas: "abuela mexicana ia veo3 comedia", "comedia mexicana hecha con inteligencia artificial", "historia animada con ia pueblo mexicano" (0), "mexican ai comedy animation veo".
 
-## Siguiente ciclo (SOLO videos hechos con IA o animación)
-1. Capturar otra vez @eldato_of para medir vistas por hora de los duelos y ver si H17 aguanta (con pregunta final contra sin pregunta, mismo canal).
-2. Buscar más canales de "100.000 X contra Y" en español e inglés: ¿moda de un canal o formato?
-3. Tutoriales de cómo se hacen esos duelos (herramientas, costo).
-4. Un duelo completo si YouTube lo permite; hoy pidió verificación a las 13:32.
-5. H14 con otro creador de animación en TikTok y YouTube.
+Ciclo 4 (formato "menos yo"): YouTube "en mi pueblo todos menos yo roblox", "…ya tienen… animacion", "…historia roblox ia", "in my town everyone except me roblox animation story", "en este pueblo todos menos yo", cuatro consultas de apodo y cuatro de cubeta. TikTok: @larpniverse, @darkxhalls, @chillibloxii, @geloshorts, @simpyvhs. Fallan: @leorobloxq, @rollocriollo.
+Páginas fuera de la red permitida: atlascloud.ai, clippie.ai, knowyourmeme.com, virlo.ai (solo leídas por buscador).
+
+## Siguiente ciclo (FOCO: "En mi pueblo todos… menos yo")
+1. Muestra animada de La cubeta: primeros 14 s en 3D por código, sin gastar créditos. El motor de anim-minecraft no está en este contenedor.
+2. Otras dos reglas mexicanas para el mismo pueblo, revisando antes que no existan.
+3. Más historias completas con pocas vistas del mismo formato, para comparar (hoy casi todas son exitosas).
+4. Volver a medir el coro y el "menos yo" con más títulos.

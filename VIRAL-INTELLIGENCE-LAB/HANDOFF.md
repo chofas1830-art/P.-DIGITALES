@@ -23,11 +23,15 @@
 
 **Riesgo:** desde el 1-oct-2026 YouTube baja el alcance de Shorts resubidos o agregados (leído en buscador). Material propio y historias distintas, no plantilla con otro objeto.
 
-## Qué producir ya
+## Foco: "En mi pueblo todos… menos yo" (lo pidió el usuario)
+Receta: regla que se ve en 3 s → 3 o 4 vecinos cada vez peor → "menos yo" → le sale mal → la regla se voltea → remate con algo sembrado, sin explicarlo. Medido en 10 historias completas. El coro "huss" no separa éxitos (33 contra 64 títulos, p = 0.99). **Producir primero: La cubeta (68 s).**
+
+## Después de ese foco
 **Alcance: solo videos hechos con IA o animación.** Orden: G6 ovnis (2 tomas) → G5 bache → G4 cobijas → G2 boda → G3 kilo → G1 vaca. Luego `production/PLAN_7_DIAS.md`.
 
 | Quiero… | Archivo |
 |---|---|
+| **Formato "En mi pueblo… menos yo": análisis y guion La cubeta** | `production/EN_MI_PUEBLO.md` |
 | Guiones con tiempos | `production/GUIONES_EXPERIMENTALES.md` |
 | 10 formatos completos para IA | `production/FORMATOS_COMPLETOS.md` |
 | 5 estructuras | `production/FORMULAS_NARRATIVAS.md` |
@@ -35,7 +39,7 @@
 | 15 videos medidos completos | `research/references/c2_forense.md` · `c3_forense.md` |
 | Hipótesis, a favor y en contra | `research/HIPOTESIS_Y_APRENDIZAJES.md` |
 | Experimentos E01 a E06 | `research/experiments/` |
-| 105 videos con fuente y hora | `research/database/DATABASE_VIDEOS.csv` |
+| 125 videos con fuente y hora | `research/database/DATABASE_VIDEOS.csv` |
 | Qué ya se buscó y qué sigue | `research/ESTADO.md` |
 
 ## Herramientas que funcionan (pruebas de las 10 skills: `.claude/skills/pruebas.sh <python del venv>`)
