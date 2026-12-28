@@ -1,0 +1,11 @@
+# La cubeta: muestra animada (65 s)
+Borrador para evaluar la idea. Todo por código y gratis: 3D en Three.js, voz de Piper (español de México), música y efectos sintetizados.
+
+1. Carpeta de trabajo con `npm i three@0.169`, y un venv con `piper-tts numpy scipy`.
+2. En `voz/`: `es_MX-claude-high` y `es_MX-ald-medium` (`.onnx` y `.onnx.json`) de huggingface.co/rhasspy/piper-voices.
+3. `python tts.py` (voces) → `python tiempo.py` (tiempos de tomas y subtítulos) → `python audio.py` (mezcla).
+4. `mkdir cuadros`, y `node pinta.js video 0 4` … `3 4` en paralelo (cuadros a 24 fps).
+5. `ffmpeg -framerate 24 -i cuadros/%05d.jpg -i audio.wav -c:v libx264 -pix_fmt yuv420p -c:a aac -shortest cubeta.mp4`
+
+Otro episodio: cambia `lineas.json`, la lista `S` de `tiempo.py` y las tomas `TO` de `escena.html`. Pueblo, cuarto, personajes, caras y cubetas se reutilizan.
+Antes de publicar con esta voz, revisar la licencia de cada modelo en su ficha.

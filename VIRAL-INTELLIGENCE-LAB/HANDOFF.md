@@ -24,7 +24,7 @@
 **Riesgo:** desde el 1-oct-2026 YouTube baja el alcance de Shorts resubidos o agregados (leído en buscador). Material propio y historias distintas, no plantilla con otro objeto.
 
 ## Foco: "En mi pueblo todos… menos yo" (lo pidió el usuario)
-Receta: regla que se ve en 3 s → 3 o 4 vecinos cada vez peor → "menos yo" → le sale mal → la regla se voltea → remate con algo sembrado, sin explicarlo. Medido en 10 historias completas. El coro "huss" no separa éxitos (33 contra 64 títulos, p = 0.99). **Producir primero: La cubeta (68 s).**
+Receta: regla que se ve en 3 s → 3 o 4 vecinos cada vez peor → "menos yo" → le sale mal → la regla se voltea → remate con algo sembrado, sin explicarlo. Medido en 10 historias completas. El coro "huss" no separa éxitos (33 contra 64 títulos, p = 0.99). **La cubeta v1 ya está animada (65 s, 3D por código, sin costo): `production/la_cubeta/la_cubeta_v1.mp4`; cómo repetirla, en su README.** Falta la opinión del usuario.
 
 ## Después de ese foco
 **Alcance: solo videos hechos con IA o animación.** Orden: G6 ovnis (2 tomas) → G5 bache → G4 cobijas → G2 boda → G3 kilo → G1 vaca. Luego `production/PLAN_7_DIAS.md`.

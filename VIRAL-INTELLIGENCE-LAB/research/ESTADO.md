@@ -23,7 +23,7 @@ Ciclo 4 (formato "menos yo"): YouTube "en mi pueblo todos menos yo roblox", "…
 Páginas fuera de la red permitida: atlascloud.ai, clippie.ai, knowyourmeme.com, virlo.ai (solo leídas por buscador).
 
 ## Siguiente ciclo (FOCO: "En mi pueblo todos… menos yo")
-1. Muestra animada de La cubeta: primeros 14 s en 3D por código, sin gastar créditos. El motor de anim-minecraft no está en este contenedor.
+1. La cubeta v1 ya está animada completa (65 s, `production/la_cubeta/`). Esperar la opinión del usuario antes de rehacerla; mientras, avanzar con los puntos 2 a 4.
 2. Otras dos reglas mexicanas para el mismo pueblo, revisando antes que no existan.
 3. Más historias completas con pocas vistas del mismo formato, para comparar (hoy casi todas son exitosas).
 4. Volver a medir el coro y el "menos yo" con más títulos.

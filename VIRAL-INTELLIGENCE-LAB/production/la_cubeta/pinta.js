@@ -1,0 +1,7 @@
+const {chromium}=require('playwright'),fs=require('fs'),http=require('http'),path=require('path');
+(async()=>{const [modo,a,b]=process.argv.slice(2);const srv=http.createServer((q,r)=>{const f=path.join(__dirname,decodeURIComponent(q.url.split('?')[0]));fs.readFile(f,(e,d)=>{if(e){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':f.endsWith('.js')?'text/javascript':f.endsWith('.json')?'application/json':'text/html'});r.end(d)})}).listen(0);await new Promise(r=>srv.on('listening',r));
+const n=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});const p=await n.newPage();p.on('pageerror',e=>{console.log('ERR',e.message);process.exit(1)});p.on('console',m=>{if(m.type()=='error')console.log('C',m.text().slice(0,200))});await p.goto(`http://localhost:${srv.address().port}/escena.html`);await p.waitForFunction('window.listo',{timeout:20000});
+const g=async(t,f)=>fs.writeFileSync(f,Buffer.from((await p.evaluate(t=>pinta(t),t)).split(',')[1],'base64'));
+if(modo=='fotos'){const L=JSON.parse(fs.readFileSync(a));for(let i=+b;i<L.length;i+=3)await g(L[i],`fotos/${String(i).padStart(3,'0')}.jpg`)}
+else{const FPS=24,d=await p.evaluate('listo'),N=Math.floor(d*FPS);for(let i=Math.floor(N*a/b);i<Math.floor(N*(+a+1)/b);i++)await g(i/FPS,`cuadros/${String(i).padStart(5,'0')}.jpg`)}
+await n.close();process.exit(0)})()

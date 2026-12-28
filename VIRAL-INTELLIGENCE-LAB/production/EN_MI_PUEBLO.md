@@ -72,6 +72,8 @@ Iguales, copiarse, pagar bailando, mentir, gritar, volar, leer la mente, ser gig
 **Grito propio:** "¡Apartado!", en lugar del coro ajeno.
 **Protagonista:** Toño, todo de amarillo, tenis rojos, cubeta azul nueva. Pueblo en rosa, verde y azul.
 
+**Muestra animada:** `la_cubeta/la_cubeta_v1.mp4` (65 s). En ella "Menos yo" pasa en el cuarto de Toño, para que la cubeta vieja se vea desde el segundo 5.
+
 ## Guion (68 s)
 [0-3] VOZ: En mi pueblo, si le pones una cubeta, es tuyo.
 [0-3] VISUAL: 1. Cubeta roja cae en primer plano y suena "toc"; detrás, una calle llena de cubetas.
