@@ -1,4 +1,4 @@
-# ADN de formatos (versión 1, se actualiza por ciclo)
+# ADN de formatos (versión 2, ciclo 2)
 
 ## 1. Pueblo con regla absurda — "En mi pueblo, si… "
 - **DATO:** 7.5 M y 6.8 M en menos de una semana (@Rollocriollo-m4f, 34.6 mil subs); 14.5 M y 4.7 M (@Gelo2MC); 3.8 M (@SimpyWTF).
@@ -28,10 +28,15 @@
 - **DATO:** 171.8 M (ranking de bromas, @MaxiRanks), 3.7 M (ranking a ciegas de comida).
 - **OBSERVACIÓN:** lista 1-5 vacía que se va llenando: promesa visual de que falta algo.
 
-## 6. Decisión que parece estúpida (candidata principal, ver H9)
-- **DATO:** @soylube1 (9.73 mil subs): 4.8 M, 2.9 M, 2.0 M y 1.0 M; mediana del canal 2.2 mil.
-- **Estructura (de títulos y fotogramas):** alguien hace algo que lo perjudica a simple vista → lo critican → llega la crisis → era lo correcto.
-- El arranque del Ricks de 38 M y el de "He sawed…" (37.8 M) comparten esa paradoja.
+## 6. Terco que tenía razón
+- **DATO:** @soylube1 (9.73 mil subs): 4.8 M, 2.9 M, 2.0 M y 1.0 M; mediana del canal 2.2 mil. En TikTok, 674, 253 y 213 mil; el resto por debajo de 15 mil.
+- **Estructura medida en 9 videos completos:** `references/c2_forense.md`. Es la misma en éxitos y fracasos: no predice.
+- La paradoja en el título no se replicó en otros 8 canales (E02).
+
+## 7. Mundo local con intruso imposible
+- **DATO:** @mundo.pixar0 en TikTok, 15 videos, mediana 3,142 vistas; el mejor, 94,100 con 6,190 compartidos.
+- **Estructura medida:** 5 planos de unos 5 s, sin voz, letrero local legible en cada plano, comida al final.
+- **Confusor:** personajes de estudios. No usarlos: derechos de terceros.
 
 ## Riesgo de plataforma que cambia la estrategia
 Desde el 1-oct-2026 YouTube favorece lo original en Shorts y baja el alcance de canales que sobre todo agregan o resuben ([anuncio](https://support.google.com/youtube/blog/470890423/prioritizing-original-content-on-shorts?hl=en), leído vía buscador, no abierto). Narrar encima de clips ajenos no bastaría. Una serie propia debe variar conflicto, mecánica y final, no solo el objeto.

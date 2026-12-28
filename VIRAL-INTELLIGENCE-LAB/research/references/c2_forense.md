@@ -18,7 +18,7 @@ Medido con `forense.py` (cortes con OpenCV, voz con Whisper small, audio). Captu
 | 164 | 7723606396909931790 | @soylube1 | 75 | 25.5 | 1.66 | 0 | 215 | 4 | 16.4 | 0 |
 
 ## Dentro de un mismo creador (@soylube1, n=9), ¿qué medida acompaña a las vistas?
-Spearman: cortes/min -0.35, plano mediano -0.28, cortes 0-3 s +0.05, palabras/min +0.07, rango dB -0.52. Con n=9 hace falta |rho| ≥ 0.70 para p<0.05: **ninguna medida de edición separa éxitos de fracasos** si no llega ahí.
+Spearman: cortes/min -0.35, plano mediano -0.28, cortes 0-3 s +0.05, palabras/min +0.07, rango dB -0.52. Con n=9 hace falta |rho| ≥ 0.70 para p<0.05 y ninguna llega: **la edición no separa éxitos de fracasos en esta muestra**.
 
 ## Esqueleto común de los 9 (duran 71 a 81 s, voz desde el segundo 0, 206 a 226 palabras/min)
 | Tramo | Qué pasa |

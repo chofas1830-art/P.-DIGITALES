@@ -4,7 +4,7 @@
 
 **Método.** Listados públicos de YouTube → ficha pública (vistas, me gusta, comentarios y fecha exactos) → 4 fotogramas públicos por video (0, 25, 50, 75 %) → video completo solo cuando YouTube lo sirve sin pedir verificación.
 
-**Qué NO se pudo ver.** Retención, compartidos y porcentaje de deslizados no son públicos. TikTok, Instagram y Facebook estaban bloqueados por la red de la sesión.
+**Qué NO se pudo ver.** Retención y porcentaje de deslizados no son públicos; los compartidos solo en TikTok. Instagram y Facebook piden iniciar sesión: no hay datos de esas dos redes.
 
 ## Tutoriales: qué enseñan los que ya lo hacen
 Más de 50 tutoriales localizados (`database/raw/c1_tutoriales.jsonl`). Lo útil, según sus descripciones y capítulos:

@@ -16,6 +16,9 @@ Estados: **viva** · **debilitada** · **caída** · **asociación** (hay relaci
 | H10 | El auge de un "En mi pueblo" dura días, no meses | viva | Medido: 7.48 M con +0.15 %/h al día 5; 6.83 M con +0.13 %/h al día 6 | Seguir capturando; 16 min entre capturas es poco |
 | H11 | **Lugar real y reconocible → compartidos.** Mostrar algo fantástico en un sitio que la gente conoce hace que lo mande a los suyos | viva, candidata principal | TikTok @mundo.pixar0 (Xalapa): mediana 7.66 compartidos por 1,000 vistas, hasta 65.8; @cosasquepasanenmipueblo1 2.04; @soylube1 0.17 | Una sola cuenta y usa personajes de estudios, que pueden ser la causa. Falta: mismo lugar sin personajes famosos, y personajes famosos sin lugar |
 | H12 | En una misma cuenta, más compartidos por vista acompaña a más vistas | mixta | Spearman: @mundo.pixar0 +0.83 (n=15), @soylube1 +0.71 (n=8), @mrbeast +0.65 (n=40) | @cosasquepasanenmipueblo1 −0.19 (n=40). La dirección causal no se puede saber con esto |
+| H13 | Con el mismo esqueleto gana la historia con villano y problema humanos reconocibles | debilitada a nivel de título (E04, p=0.53 y 0.80); abierta a nivel de historia completa | En TikTok @soylube1: fraude de autos, vecino que no abre, hija dormida contra lava, meteoro y papalote | Regla escrita después de ver los datos; los tres éxitos salieron 24-25 dic; en YouTube el canal tiene 2.9 M con puro ingenio físico |
+| H14 | **La elección de historia pesa más que la edición o la suerte de una plataforma** | viva, la mejor sostenida | E03: los mismos 8 videos en TikTok y YouTube, rho 0.83 (p=0.008); ninguna medida de edición acompaña a las vistas (n=9) | Un solo creador; falta otro que publique lo mismo en dos redes |
+| H15 | **Los éxitos son pocos y vienen en racha** | viva, medida en 32 canales | E05: 8.9 % llega a 10× la mediana; racha con p<0.05 en 16 de 32 canales | Exploratorio; edad, moda y empuje del canal pueden explicar la racha |
 
 ## Lo que casi nos engaña
 - **Edad.** Un video de hoy con 44 mil vistas no es un fracaso. Comparar siempre fecha.
@@ -32,3 +35,5 @@ Estados: **viva** · **debilitada** · **caída** · **asociación** (hay relaci
 | 13:11 | Nace H9 | Orden cronológico de @soylube1: preguntas en ~1.6 mil, decisiones absurdas hasta 4.8 M |
 | 13:15 | H9 baja de candidata principal a recurso de escritura | E02 pre-registrado y a ciegas: percentil 0.49 contra 0.50, p=0.97 en 8 canales |
 | 13:18 | TikTok entra a la base con compartidos y guardados; nacen H11 y H12 | Perfiles públicos legibles; YouTube no publica compartidos |
+| 13:24 | H13 nace y se debilita el mismo ciclo; se abandona la búsqueda de reglas en títulos | E04: tres códigos a ciegas sin evidencia |
+| 13:26 | La estrategia pasa de "encontrar la fórmula" a "probar muchas historias con un esqueleto fijo y seguir rápido la que pegue" | E03 y E05 |
