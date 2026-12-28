@@ -21,8 +21,13 @@ Estados: **viva** · **debilitada** · **caída** · **asociación** (hay relaci
 | H15 | **Los éxitos son pocos y vienen en racha** | viva, medida en 32 canales | E05: 8.9 % llega a 10× la mediana; racha con p<0.05 en 16 de 32 canales | Exploratorio; edad, moda y empuje del canal pueden explicar la racha |
 | H16 | **Reconocer a alguien → compartidos.** Lo que se manda es "así eres tú", no el lugar | nueva | @alvarado_xx9: 14.79 por mil, el doble que @yoamotijuana; dentro de lo local va de 1.35 a 14.79 | Una cuenta; falta humor de situación no regional |
 | H17 | **Dejar que el público elija al siguiente rival → comentarios** | nueva, candidata para IA | @eldato_of: parte 2 con 17.5 comentarios por mil vistas; parte 1, 2.8; otro duelo, 11.4 | Un canal, videos de 1 a 3 días; falta un duelo sin pregunta final del mismo canal |
-| H18 | **Pista sembrada que regresa en el final → más vistas en "menos yo"** | nueva | Gelo (4.7 M), árbol de exámenes (2.4 M), casa que crece (1.4 M) | Muestra casi toda de éxitos; faltan fracasos completos |
+| H18 | **Pista sembrada que regresa en el final → más vistas en "menos yo"** | sin apoyo (E07, rho -0.14, p=0.53) | Gelo (4.7 M), árbol de exámenes (2.4 M), casa que crece (1.4 M) | Muestra casi toda de éxitos; faltan fracasos completos |
 | H19 | **El coro "huss" sube las vistas** | descartada por ahora | Está en varios éxitos | 33 títulos con coro contra 64 sin coro: misma media logarítmica, p = 0.99 |
+| H20 | Problema propio más temprano → más vistas | sin apoyo (E07, p=0.62) | Parecía de cajón | 19 historias a ciegas, dentro del creador |
+| H21 | Cadena causal ("por eso", no "y luego") → más vistas | sin apoyo (E07, p=0.89) | Consejo clásico de guion | Se conserva como oficio, no como palanca probada |
+| H22 | Razón clara para mandarlo → más vistas | abierta (E07, rho +0.31, p=0.22) | Los compartidos reales sí acompañan (rho +0.72 en 57 videos) | Juzgarlo leyendo no basta |
+| H23 | Más cortes por minuto → más vistas | **descartada** | Primera muestra: rho +0.53, p=0.039 entre 13 pruebas | 38 videos nuevos: rho -0.08, p=0.63 |
+| H24 | Premisa sobre un tipo de persona → más vistas | sin apoyo (E07, p=0.35) | En @darkxhalls, los 6 más vistos de 18 | 216 títulos de otros canales |
 
 ## Lo que casi nos engaña
 - **Edad.** Un video de hoy con 44 mil vistas no es un fracaso. Comparar siempre fecha.

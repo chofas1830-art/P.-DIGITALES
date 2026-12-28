@@ -29,7 +29,7 @@ Origen: el video de @larpniverse del 13-nov-2026 y su coro "huss" (respiración 
 | 50-80 % | La regla se le voltea | El viento reparte su examen reprobado por el pueblo |
 | Final | Remate de una línea que usa la misma regla, **sin explicarla** | Dice "le echo de menos" y su casa por fin crece |
 
-**Los finales que mejor cierran regresan a algo sembrado antes.** Gelo siembra una curita y un subibaja que no se mueve; los dos resuelven la historia. En el árbol, las pelotas de tenis avisan que viene el viento.
+**Los finales de más oficio regresan a algo sembrado antes (E07: eso no los hizo más vistos).** Gelo siembra una curita y un subibaja que no se mueve; los dos resuelven la historia. En el árbol, las pelotas de tenis avisan que viene el viento.
 
 ## Qué muestran
 - **La regla se puede ver**: casa que crece, árbol de exámenes, suéter igual. Nada que haya que explicar.
@@ -73,6 +73,8 @@ Iguales, copiarse, pagar bailando, mentir, gritar, volar, leer la mente, ser gig
 **Protagonista:** Toño, todo de amarillo, tenis rojos, cubeta azul nueva. Pueblo en rosa, verde y azul.
 
 **Muestra animada:** `la_cubeta/la_cubeta_v1.mp4` (65 s). En ella "Menos yo" pasa en el cuarto de Toño, para que la cubeta vieja se vea desde el segundo 5.
+
+**Hay una versión 2, mejor armada, en `ESTRUCTURA_MADRE.md`.**
 
 ## Guion (68 s)
 [0-3] VOZ: En mi pueblo, si le pones una cubeta, es tuyo.
