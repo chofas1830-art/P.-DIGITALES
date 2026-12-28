@@ -1,0 +1,26 @@
+# Hipótesis y aprendizajes
+
+Estados: **viva** · **debilitada** · **caída** · **asociación** (hay relación medida, no causa). Ninguna es causa: falta experimento propio.
+
+| # | Hipótesis | Estado | Evidencia | Qué la refutaría |
+|---|---|---|---|---|
+| H1 | Copiar título y tema de un éxito no transfiere sus vistas | asociación | "The Job Nobody Wants in Japan": original 20.0 M; copias halladas de 2.6 mil a 26 mil. @itsGoonimation (188 subs) replica varios títulos de Ricks y su máximo visible es 30 mil | Copias tempranas con >1 M. Confusor: tamaño del canal |
+| H2 | Un primer fotograma con acción rara da más vistas | **debilitada** | Prueba ciega E01, 34 videos del mismo canal: acción 1.33×, p=0.32; anomalía 1.43×, p=0.30 | Ya sin apoyo: queda como higiene |
+| H3 | El tipo de título ("Why", "How", "The") predice vistas | **debilitada** | Mismo canal, n=34: p entre 0.39 y 0.82 | — |
+| H4 | Más comentarios por vista = más alcance | **caída** | Ricks, n=34: Spearman −0.62 entre comentarios/1000 y vistas. En la muestra mixta, −0.05 | El denominador incluye vistas, lo que por sí solo empuja a negativo |
+| H5 | Cambiar de chistes ilustrados a historias curiosas animadas disparó Ricks Clips | asociación | Mediana de 0.11 M (10 videos, jul-ago) a 7.5 M (38 videos, desde oct) | Confusores: cambió también animación, frecuencia y momento |
+| H6 | Cortar rápido es necesario | **debilitada** | Dos éxitos opuestos: 9.3 cortes/min (38 M) y 49.6 (6.8 M) | n=2 |
+| H7 | La regla absurda + víctima + trampa a la regla sostiene "En mi pueblo" | viva | @Rollocriollo-m4f: 34.6 mil subs, 2 videos >6.8 M en una semana | Mismo formato y canal con mediana de 82 mil: el formato no basta |
+| H8 | Explicar al final (premio) retiene más que explicar al principio | viva | "Ancient Jar" explica el mecanismo solo en el último cuarto; los dos peores videos maduros de la era nueva (186 y 353 mil) tienen títulos de explicación directa | A/B propio con el mismo tema |
+
+## Lo que casi nos engaña
+- **Edad.** Un video de hoy con 44 mil vistas no es un fracaso. Comparar siempre fecha.
+- **Mezclar canales.** 1 M es normal para @YOLOAVENTURAS (71.8 M subs) y extraordinario para @soylube1 (9.7 mil).
+- **Mirar primero los éxitos.** H2 parecía obvia viendo láminas con las vistas a la vista. A ciegas se desinfló.
+
+## Historial
+| Hora CDMX | Qué cambió | Por qué |
+|---|---|---|
+| 12:55 | La métrica principal pasa de vistas a múltiplo sobre la mediana del canal | El tamaño del canal dominaba |
+| 12:59 | H2 baja de "patrón" a "higiene" | Prueba ciega E01 |
+| 13:03 | H6 debilitada | Primeras dos mediciones con video completo |

@@ -8,7 +8,8 @@ tiempos, palabras por minuto y laminas de fotogramas. Todo es medicion sobre el 
 interpretacion se escribe aparte. Limite: 'cortes' detecta cambios bruscos de imagen; las camaras
 en movimiento continuo pueden dar pocos cortes aunque el video se sienta rapido.
 """
-import argparse, json, pathlib, subprocess, sys, tempfile
+import argparse, json, os, pathlib, subprocess, sys, tempfile
+os.environ.setdefault("HF_HUB_DISABLE_XET", "1")  # descarga estandar: el host xet suele estar bloqueado
 import cv2, numpy as np
 
 def video(ruta, umbral=0.45, min_plano=0.25):
@@ -35,10 +36,14 @@ def video(ruta, umbral=0.45, min_plano=0.25):
             "plano_mediano_s": round(float(np.median(planos)), 2), "plano_max_s": round(float(planos.max()), 2),
             "cortes_primeros_3s": sum(c <= 3 for c in cortes), "movimiento_por_segundo": seg}
 
+def muestras(wav):
+    """PCM mono 16 kHz -> float32. Se pasa asi a Whisper para no depender de la version de PyAV."""
+    return np.frombuffer(pathlib.Path(wav).read_bytes()[44:], np.int16).astype(np.float32) / 32768
+
 def audio(ruta, wav):
-    r = subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(ruta), "-vn", "-ac", "1", "-ar", "16000", str(wav)], capture_output=True)
+    r = subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(ruta), "-vn", "-ac", "1", "-ar", "16000", "-fflags", "+bitexact", "-map_metadata", "-1", str(wav)], capture_output=True)
     if r.returncode or not pathlib.Path(wav).exists(): return None
-    x = np.frombuffer(pathlib.Path(wav).read_bytes()[44:], np.int16).astype(np.float32) / 32768
+    x = muestras(wav)
     if not len(x): return None
     n = 1600; m = len(x) // n; rms = np.sqrt((x[:m * n].reshape(m, n) ** 2).mean(1) + 1e-12); db = 20 * np.log10(rms)
     sil, ini = [], None
@@ -53,7 +58,7 @@ def audio(ruta, wav):
 
 def voz(wav, modelo):
     from faster_whisper import WhisperModel
-    segs, info = WhisperModel(modelo, device="cpu", compute_type="int8", cpu_threads=4).transcribe(str(wav), word_timestamps=True, vad_filter=True)
+    segs, info = WhisperModel(modelo, device="cpu", compute_type="int8", cpu_threads=2).transcribe(muestras(wav), word_timestamps=True, vad_filter=True)
     ps = [(w.start, w.end, w.word.strip()) for s in segs for w in (s.words or [])]
     if not ps: return {"idioma": info.language, "n_palabras": 0, "texto": ""}
     hab = ps[-1][1] - ps[0][0]; pausas = [round(b[0] - a[1], 2) for a, b in zip(ps, ps[1:])]
@@ -85,7 +90,7 @@ def main():
     with tempfile.TemporaryDirectory() as td:
         w = pathlib.Path(td) / "a.wav"; r["audio"] = audio(a.video, w)
         r["voz"] = None if a.sin_voz or r["audio"] is None else voz(w, a.modelo)
-    (out / f"{a.id}.json").write_text(json.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8")
+    (out / f"{a.id}.json").write_text(json.dumps(r, ensure_ascii=False, indent=1, default=lambda o: o.item()), encoding="utf-8")
     if a.laminas:
         L = pathlib.Path(a.laminas); L.mkdir(parents=True, exist_ok=True); d = r["video"]["duracion_s"]
         lamina(a.video, [0, .5, 1, 1.5, 2, 2.5, 3, 4, 5, 6] + list(np.linspace(7, max(7.1, d - .3), 14)), L / f"{a.id}.jpg", 8)
