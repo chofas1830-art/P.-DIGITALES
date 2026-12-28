@@ -36,7 +36,7 @@ Orden: G5 bache → G4 abuela → G2 boda → G3 kilo → G1 vaca. Luego `produc
 | 84 videos con fuente y hora | `research/database/DATABASE_VIDEOS.csv` |
 | Qué ya se buscó y qué sigue | `research/ESTADO.md` |
 
-## Herramientas que funcionan (todas con prueba en `./pruebas.sh`)
+## Herramientas que funcionan (pruebas de las 10 skills: `.claude/skills/pruebas.sh <python del venv>`)
 `shorts_publicos.py` listados de YouTube · `tiktok_publico.py` perfiles de TikTok con compartidos y guardados · `ficha_publica.py` cifras exactas · `velocidad.py` vistas por hora · `rachas.py` tasa de éxito · `forense.py` cortes, voz y audio · `patrones.py` contraste con p · `revisar_guion.py`, `revisar_hooks.py`, `originalidad.py`.
 
 ## Trampas
