@@ -27,3 +27,11 @@
 ## 5. Ranking o medidor en pantalla
 - **DATO:** 171.8 M (ranking de bromas, @MaxiRanks), 3.7 M (ranking a ciegas de comida).
 - **OBSERVACIÓN:** lista 1-5 vacía que se va llenando: promesa visual de que falta algo.
+
+## 6. Decisión que parece estúpida (candidata principal, ver H9)
+- **DATO:** @soylube1 (9.73 mil subs): 4.8 M, 2.9 M, 2.0 M y 1.0 M; mediana del canal 2.2 mil.
+- **Estructura (de títulos y fotogramas):** alguien hace algo que lo perjudica a simple vista → lo critican → llega la crisis → era lo correcto.
+- El arranque del Ricks de 38 M y el de "He sawed…" (37.8 M) comparten esa paradoja.
+
+## Riesgo de plataforma que cambia la estrategia
+Desde el 1-oct-2026 YouTube favorece lo original en Shorts y baja el alcance de canales que sobre todo agregan o resuben ([anuncio](https://support.google.com/youtube/blog/470890423/prioritizing-original-content-on-shorts?hl=en), leído vía buscador, no abierto). Narrar encima de clips ajenos no bastaría. Una serie propia debe variar conflicto, mecánica y final, no solo el objeto.

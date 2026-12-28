@@ -12,6 +12,8 @@ Estados: **viva** · **debilitada** · **caída** · **asociación** (hay relaci
 | H6 | Cortar rápido es necesario | **debilitada** | Dos éxitos opuestos: 9.3 cortes/min (38 M) y 49.6 (6.8 M) | n=2 |
 | H7 | La regla absurda + víctima + trampa a la regla sostiene "En mi pueblo" | viva | @Rollocriollo-m4f: 34.6 mil subs, 2 videos >6.8 M en una semana | Mismo formato y canal con mediana de 82 mil: el formato no basta |
 | H8 | Explicar al final (premio) retiene más que explicar al principio | viva | "Ancient Jar" explica el mecanismo solo en el último cuarto; los dos peores videos maduros de la era nueva (186 y 353 mil) tienen títulos de explicación directa | A/B propio con el mismo tema |
+| H9 | **Decisión que parece estúpida** ("Vendió su última agua… para comprar una malla") da más vistas que preguntar "¿por qué…?" | viva, candidata principal | @soylube1, 47 Shorts: mediana 11 mil contra 1.6 mil (6.9×, p=0.0002); los 6 videos de más de 390 mil tienen esa forma | Que no aparezca en otros canales. Confusores: la regla se escribió después de ver los títulos y el canal cambió de formato con el tiempo |
+| H10 | El auge de un "En mi pueblo" dura días, no meses | viva | Medido: 7.48 M con +0.15 %/h al día 5; 6.83 M con +0.13 %/h al día 6 | Seguir capturando; 16 min entre capturas es poco |
 
 ## Lo que casi nos engaña
 - **Edad.** Un video de hoy con 44 mil vistas no es un fracaso. Comparar siempre fecha.
@@ -24,3 +26,5 @@ Estados: **viva** · **debilitada** · **caída** · **asociación** (hay relaci
 | 12:55 | La métrica principal pasa de vistas a múltiplo sobre la mediana del canal | El tamaño del canal dominaba |
 | 12:59 | H2 baja de "patrón" a "higiene" | Prueba ciega E01 |
 | 13:03 | H6 debilitada | Primeras dos mediciones con video completo |
+| 13:09 | Se agrega medición propia de velocidad (vistas por hora entre capturas) | Social Blade bloquea y ViewStats no carga datos desde aquí |
+| 13:11 | Nace H9 | Orden cronológico de @soylube1: preguntas en ~1.6 mil, decisiones absurdas hasta 4.8 M |

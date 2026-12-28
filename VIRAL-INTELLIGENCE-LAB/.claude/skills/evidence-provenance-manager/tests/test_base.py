@@ -17,4 +17,8 @@ class T(unittest.TestCase):
             w = csv.DictWriter(f, base.COLS); w.writeheader()
             for v in ("10", "10"): w.writerow({"id": "x", "vistas": v, "me_gusta": "50"})
         self.assertEqual(base.validar(f.name), 1); os.unlink(f.name)
+    def test_velocidad(self):
+        from velocidad import velocidades
+        c = lambda h, v: {"id": "x", "vistas_ficha": v, "capturado_utc": f"2026-12-28T{h}:00:00+00:00"}
+        self.assertEqual(velocidades([c(12, 1500), c(10, 1000)])[0]["vistas_por_hora"], 250); self.assertEqual(velocidades([c(10, 5)]), [])
 if __name__ == "__main__": unittest.main()

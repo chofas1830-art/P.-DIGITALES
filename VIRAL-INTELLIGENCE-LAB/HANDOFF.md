@@ -9,6 +9,9 @@
   2. Canales chicos sí explotan con mundo propio: @Rollocriollo-m4f (34.6 mil subs) 7.5 M; @soylube1 (9.7 mil subs) 4.8 M.
   3. No hay ritmo de corte mágico: 9 cortes/min dio 38 M, 50 cortes/min dio 6.8 M. Ambos empiezan a hablar en 0.0 s.
   4. "Arranca con acción rara" sonaba perfecto y NO pasó la prueba ciega.
+  5. Fórmula candidata: **una decisión que parece estúpida y resulta correcta** (en un canal, 6.9× la mediana de los títulos en pregunta; falta replicarla en otros).
+  6. Desde el 1-oct-2026 YouTube baja el alcance de Shorts resubidos o agregados: hay que hacer material propio.
+  7. Los éxitos "En mi pueblo" se frenan en 5 o 6 días: hace falta serie, no un solo golpe.
 - **Nada aquí es causa demostrada.** Falta publicar y medir.
 
 ## Dónde está cada cosa
