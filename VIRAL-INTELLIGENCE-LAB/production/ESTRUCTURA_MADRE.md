@@ -26,7 +26,9 @@ Pasa solo si cumple las tres:
 3. **Cada escena cambia algo:** quién va ganando, qué tan grande es o qué sabemos.
 4. **Una frase para mandar.** Escríbela primero. Debe servir fuera del video: "yo ya aparté".
 
-## Ritmo (piso del formato, medido en E08)
+## Ritmo: referencia, no obligación
+**Decisión del usuario (28-dic):** la v2 de La cubeta, con 84 golpes visuales por minuto, se sintió apresurada y su historia no gustó. Se volvió a la historia original con más pausas (v3). Primero que se entienda y se sienta; la velocidad va después. Los números de abajo describen a los más vistos, no son meta.
+
 - **65 golpes visuales por minuto o más**: corte, acercamiento de golpe, sacudida, explosión o algo que cae. Uno cada 0.9 s.
 - Cada corte cambia de tamaño: general → cara → objeto muy de cerca. Nunca dos tomas iguales seguidas.
 - Explosión solo en los golpes de la historia, cada una más grande que la anterior.
@@ -47,7 +49,7 @@ En mi pueblo, si ___, ___. [Vecino 1] ___. [Vecino 2] ___. Pero hoy ___ me quit�
 
 **Otra regla que pasa la frase de prueba (falta buscar si ya existe):** *En mi pueblo, si dices "ya voy en camino", apareces donde de verdad estás.* La novia aparece con el novio en la regadera; el plomero aparece en su cama. A Toño lo manda su mamá por las tortillas…
 
-# La cubeta, versión 2 (con esta estructura)
+# La cubeta, versión 2 (descartada por el usuario; queda como ejemplo de la estructura)
 **Frase para mandar:** "Yo no me puedo ir. Yo ya aparté."
 
 | Seg | Voz | Imagen |
