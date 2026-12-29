@@ -1,9 +1,9 @@
 # Plan de experimentación de 7 días
-Meta: aprender qué **historia** jala, no hacerse viral en una semana. Con la tasa medida (8.9 % de videos a 10 veces la mediana) 12 videos distintos dan cerca de 67 % de ver al menos un éxito, si se comportan como la muestra. Un canal nuevo puede rendir menos.
+Meta: aprender qué **historia** jala, no hacerse viral en una semana. Con la tasa medida (8.9 %), 12 historias distintas dan cerca de 67 % de ver al menos una que haga 10 veces la mediana del canal, si se comportan como la muestra. En un canal nuevo eso puede ser unos pocos miles de vistas, no un viral. Un canal nuevo puede rendir menos.
 
 | Día | Qué se publica | Qué se decide |
 |---|---|---|
-| 1 | G6 ovnis y G5 bache | Nada. Solo registrar |
+| 1 | La cubeta v3 (si se aprueba), G6 ovnis y G5 bache | Nada. Solo registrar |
 | 2 | G2 boda y G3 kilo | Nada |
 | 3 | G1 vaca y una segunda del mundo local (otra esquina) | Primera lectura a 48 h de los del día 1 |
 | 4 | G4 cobijas e idea 8 | Comparar estructuras por retención, no por vistas |

@@ -1,5 +1,5 @@
 # Estructura madre para cualquier historia
-**Léelo así:** es el esqueleto más parecido a lo que ya pegó, no una garantía. En la prueba E07 ninguna pieza de la estructura separó éxitos de fracasos del mismo creador. Sirve para no perder por mal contada; lo que decide es la historia, y se averigua publicando varias.
+**Léelo así:** es criterio de oficio, no un retrato de los éxitos: solo 2 de los 6 más vistos tienen el problema antes del segundo 14 y solo 2 duran de 55 a 65 s. En la prueba E07 ninguna pieza de la estructura separó éxitos de fracasos del mismo creador. Sirve para no perder por mal contada; nuestra apuesta es que decide la historia, y se averigua publicando varias.
 
 ## La frase de prueba (antes de escribir nada)
 > En mi pueblo, si **[algo que la gente hace diario]**, **[consecuencia que se ve]**.
@@ -37,7 +37,7 @@ Pasa solo si cumple las tres:
 - Destellos: menos de tres por segundo, por la gente sensible a la luz.
 - Se mide con `retention-pattern-analyzer/scripts/estimulo.py video.mp4 --out x.json`.
 
-## Examen (con un no, se reescribe)
+## Examen de claridad (un "no" es aviso, no rechazo)
 - [ ] El problema propio empieza antes del segundo 14.
 - [ ] Ninguna escena se puede quitar sin que se rompa la siguiente.
 - [ ] La pista del final se vio antes del segundo 10.
@@ -69,6 +69,6 @@ En mi pueblo, si ___, ___. [Vecino 1] ___. [Vecino 2] ___. Pero hoy ___ me quit�
 | 52-55 | Mi tío apagó el motor. | Primer plano de la llave |
 | 55-60 | (sin voz) | Don Beto llega por fin con coche nuevo. En su lugar hay una cubeta. Sale el perro |
 
-**Ya animada:** `la_cubeta/la_cubeta_v2.mp4` (55 s, 84 golpes visuales por minuto).
+**Animada y descartada** (55 s, 84 golpes visuales por minuto). El video no está en git; se regenera con `la_cubeta/v2/`.
 
 **Qué cambió:** el problema pasa del segundo 31 al 9 · lo causa la regla, no una visita · se va la búsqueda de banca, sombra y tamal, que era el mismo chiste tres veces · la pelea crece hasta una imagen imposible · la abuela decide, ya no la rescatan · hay una frase para mandar · termina en risa.

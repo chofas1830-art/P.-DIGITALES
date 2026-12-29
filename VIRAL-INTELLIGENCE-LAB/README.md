@@ -7,7 +7,8 @@ Sistema para investigar videos cortos, poner a prueba hipótesis y producir form
 | Entender todo en un minuto | `HANDOFF.md` |
 | Ver las referencias | `research/database/DATABASE_VIDEOS.csv` |
 | Saber qué funciona y qué se cayó | `research/HIPOTESIS_Y_APRENDIZAJES.md` |
-| Grabar algo | `production/GUIONES_EXPERIMENTALES.md` |
+| Leer el informe completo | `INFORME_FINAL.md` |
+| Producir con IA | `production/GUIONES_EXPERIMENTALES.md` |
 
 ```bash
 uv venv .venv && uv pip install --python .venv/bin/python -r requirements.txt   # aislado, no toca el sistema

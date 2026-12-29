@@ -50,7 +50,7 @@ Origen: el video de @larpniverse del 13-nov-2026 y su coro "huss" (respiración 
 
 ## Por qué se quedarían (hipótesis, no prueba)
 1. La regla abre una pregunta en 3 segundos: "¿y a él qué le va a pasar?".
-2. Cada vecino es un chiste completo: hay premio cada 3 o 4 segundos.
+2. Cada vecino es un chiste completo: hay un chiste cada pocos segundos.
 3. Identificación: el narrador es el que quedó fuera.
 4. Pista sembrada: dan ganas de volver a verlo.
 5. Regla opinable: la gente comenta qué haría. No está medido por qué comentan.
@@ -72,9 +72,9 @@ Iguales, copiarse, pagar bailando, mentir, gritar, volar, leer la mente, ser gig
 **Grito propio:** "¡Apartado!", en lugar del coro ajeno.
 **Protagonista:** Toño, todo de amarillo, tenis rojos, cubeta azul nueva. Pueblo en rosa, verde y azul.
 
-**Muestra animada:** `la_cubeta/la_cubeta_v1.mp4` (65 s). En ella "Menos yo" pasa en el cuarto de Toño, para que la cubeta vieja se vea desde el segundo 5.
+**Primera muestra:** `la_cubeta/la_cubeta_v1.mp4` (65 s). En las dos, "Menos yo" pasa en el cuarto de Toño, para que la cubeta vieja se vea desde el segundo 5.
 
-**Hay una versión 2, mejor armada, en `ESTRUCTURA_MADRE.md`.**
+**Vigente: la versión 3** (`la_cubeta/la_cubeta_v3.mp4`, 68 s): esta misma historia con más pausas. La versión 2, con otra historia, se descartó.
 
 ## Guion (68 s)
 [0-3] VOZ: En mi pueblo, si le pones una cubeta, es tuyo.

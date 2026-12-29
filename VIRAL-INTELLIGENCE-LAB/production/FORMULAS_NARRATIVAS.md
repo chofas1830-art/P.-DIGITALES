@@ -1,5 +1,5 @@
 # Cinco estructuras reproducibles
-Salen de videos analizados completos o de fotogramas; se indica cuál. **Una estructura buena no garantiza vistas:** el mismo esqueleto hizo 164 y 674 mil vistas en la misma cuenta.
+Salen de videos analizados completos o de fotogramas; se indica cuál. **Una estructura buena no garantiza vistas:** el mismo esqueleto hizo 164 vistas y 674,400 vistas en la misma cuenta.
 
 ## 1. El terco que tenía razón (75 s) · 9 videos completos + el de 38 M
 | s | Beat | Pregunta que deja abierta |
@@ -31,7 +31,7 @@ Llenado: `[número enorme] de [cosa cotidiana] contra [enemigo cotidiano]`. La p
 ## 5. Mi ciudad con un intruso imposible (15-25 s, sin voz) · 1 completo (94 mil vistas, 6,190 compartidos)
 4 o 5 planos de 4-5 s, cámara casi fija. Cada plano = lugar real con letrero legible + personaje propio haciendo lo típico de ahí. Último plano: comida o reunión.
 Llenado: `[personaje imposible] haciendo [costumbre local] en [esquina exacta]`.
-**Por qué importa:** es la que más se comparte en la muestra, 65.8 por cada mil vistas contra 0.6 del mejor storytime.
+**Por qué importa:** un video llegó a 65.8 compartidos por cada mil vistas; la mediana de esa cuenta es 7.66 y la de @soylube1, 0.17.
 
 ## Extra. La señora que no se inmuta (8-16 s, IA realista) · 4 fotogramas de 1 caso (14.7 M)
 Reportera alarmada → señora tranquila → lo imposible pasa detrás → respuesta doméstica → pasa algo peor y se queja de un detalle.

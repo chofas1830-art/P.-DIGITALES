@@ -13,4 +13,4 @@ H25 sin apoyo: golpes visuales por minuto, rho +0.10, p=0.45. Tampoco separan so
 | La cubeta v1 | 35 | 2.2 | 4.7 s | 18.5 |
 | La cubeta v2 | 84 | 5.4 | 1.6 s | 50.8 |
 
-**Lectura:** estímulo alto parece piso del formato, no ventaja: también lo tienen los que fallan. La v2 cumplía esos números y al usuario le pareció apresurada: cumplir la cifra no basta. Sin videos lentos en la muestra ni retención pública, no se puede probar que retenga.
+**Lectura (corregida en la auditoría final):** no es piso ni ventaja demostrada, solo la descripción de 6 casos elegidos después de ver los datos. 28 de los otros 50 también llegan a 65, y dos videos de 640 a 660 mil vistas dan 46. La v2 cumplía esos números y al usuario le pareció apresurada: cumplir la cifra no basta. Sin videos lentos en la muestra ni retención pública, no se puede probar que retenga.

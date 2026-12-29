@@ -20,7 +20,7 @@ Límite: al quitar a @darkxhalls por su etiqueta #robloxstory salieron 18 títul
 ## Resultado de la codificación ciega (19 historias; La cubeta y el anuncio, fuera)
 | Variable | rho dentro del creador | p sin corregir |
 |---|---|---|
-| Problema temprano (H20) | +0.13, dirección contraria | 0.62 |
+| Problema temprano (H20) | +0.02 (corregido en la auditoría final; antes decía +0.13, p=0.62) | 0.95 |
 | Cadena causal (H21) | -0.03 | 0.89 |
 | Razón para mandarlo, juzgada en texto (H22) | +0.31 | 0.22 |
 | La regla causa el problema | -0.28 | 0.27 |
@@ -30,7 +30,8 @@ Límite: al quitar a @darkxhalls por su etiqueta #robloxstory salieron 18 títul
 
 **Ninguna separa.** El juez puso 79 de 100 a una historia con 700 vistas y 19 a una con 925,600. Ni un lector duro lo adivina leyendo.
 **Lo que sí acompaña a las vistas (57 videos):** compartidos por mil +0.72, me gusta por mil +0.70 y guardados por mil +0.61 (p<0.001 los tres); comentarios por mil -0.18 (p=0.19). Es señal de que gustó, no una pieza que se pueda poner, y no dice qué causa qué.
-**Tasa base:** de los 70 videos más recientes de tres creadores que ya dominan el formato, 4 pasan de un millón (5.7 %).
+**Tasa base:** de los 70 videos más recientes de tres creadores que ya dominan el formato, 4 pasan de un millón (5.7 %); entre los 57 con 3 días o más, 7.0 %. Los 4 son de @larpniverse y @simpyvhs; @darkxhalls, 0 de 25. No incluye a @geloshorts, con 8 de 40.
+**Tamaños:** 57 videos de 3 días o más; cortes y estímulo usan 56 porque se quitó el del anuncio. De las 19 historias, 18 se pueden comparar: la de @chillibloxii es la única de su creador.
 
 ## La cubeta v1 contra ellos
 18.5 cortes por minuto; los 57 videos de esos creadores van de 19.5 a 71.5. Fuera de lo normal, aunque los cortes no separen. El problema empieza en el segundo 30 (46 %). Nota ciega 63, lugar 9 de 21, que por lo de arriba no predice nada. Peor tramo según el juez: 17 a 30 s, "búsqueda sin urgencia".

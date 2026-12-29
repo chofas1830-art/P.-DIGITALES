@@ -9,7 +9,7 @@ El coordinador (sesión principal) reparte, integra y cuestiona. Los seis viven 
 | psychology-analyst | Mecanismo, rival y prueba | Definido |
 | editing-engineer | Plano de edición | Definido |
 | creative-strategist | Hooks, premisas, guiones | Definido |
-| performance-auditor | Errores por gravedad | Definido |
+| performance-auditor | Errores por gravedad | Ejecutado al cierre: recalculó cifras y corrigió seis puntos graves |
 
 **Por qué separados:** quien prueba una hipótesis no debe saber qué resultado conviene. En E01 el codificador no vio títulos ni vistas, y tumbó una idea que al coordinador le parecía evidente.
 

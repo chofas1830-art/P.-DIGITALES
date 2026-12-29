@@ -71,7 +71,7 @@ Todos se hacen con IA o animación generada, sin grabar a nadie. El puntaje es l
 - **Hooks (texto en pantalla):** Hoy cumple 6 años. · Se le fue el último camión. · Pidió los esquites sin chile. · Si reconoces esta esquina… · Tu colonia, pero con alebrijes.
 - **Premisas:** bache con cumpleaños (G5) · alebrije en el transporte · luchador en el tianguis.
 - **Tiempo:** 15-25 s, planos de 4-5 s. **Edición:** cámara casi fija, letrero legible en cada plano. **Narración:** ninguna.
-- **Visual:** foto propia del lugar como base. **Sonido:** música con licencia o propia más ambiente.
+- **Visual:** referencia del lugar recreada con IA. **Sonido:** música con licencia o propia más ambiente.
 - **IA:** ideal, 5 imágenes animadas.
 - **Es el que mejor prueba compartidos.** Personajes propios, nunca de estudios. Pide permiso para usar negocios como protagonistas.
 

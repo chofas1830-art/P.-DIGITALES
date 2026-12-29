@@ -3,7 +3,7 @@
 import json, pathlib, sys
 def limpiar(r):
     r = json.loads(json.dumps(r))
-    for k in ("texto", "palabras", "texto_0_5s"): (r.get("voz") or {}).pop(k, None)
+    for k in ("texto", "palabras", "texto_0_5s", "texto_0_3s"): (r.get("voz") or {}).pop(k, None)
     return r
 if __name__ == "__main__":
     if len(sys.argv) != 3: sys.exit(__doc__)
