@@ -52,7 +52,7 @@ Dentro de cada creador (57 videos): compartidos por mil (+0.72), me gusta por mi
 Arrancar con acción rara · decisión que parece estúpida en el título · más cortes, más vistas · el coro "huss" · problema temprano · cadena causal · pista sembrada · premisa sobre un tipo de persona. Todas están en `research/HIPOTESIS_Y_APRENDIZAJES.md`.
 
 ### Ritmo: lo que dijo el dato y lo que dijo el ojo
-Los 6 videos más vistos dan de 65 a 111 golpes visuales por minuto, pero 28 de los otros 50 también llegan a 65, y hay videos de 640 a 660 mil vistas con 46. No es requisito ni ventaja demostrada. "La cubeta" v2 cumplía la cifra (84) y al usuario le pareció apresurada. La v3 da 40, fuera del rango de los 6 más vistos; es una decisión consciente. **Regla del laboratorio: primero que se entienda y se sienta; la velocidad va después.**
+Los 6 videos más vistos dan de 65 a 111 golpes visuales por minuto, pero 28 de los otros 50 también llegan a 65, y hay videos de 640 a 660 mil vistas con 46. No es requisito ni ventaja demostrada. "La cubeta" v2 cumplía la cifra (84) y al usuario le pareció apresurada. La v1 da 35 y la v3 da 40. El usuario comparó las tres y prefirió la v1: ni más velocidad (v2) ni más pausas, cámaras y explosión (v3) la mejoraron. **Regla del laboratorio: primero que se entienda y se sienta; la velocidad va después.**
 
 ### Entregables creativos
 | Pedido | Dónde |
@@ -63,7 +63,7 @@ Los 6 videos más vistos dan de 65 a 111 golpes visuales por minuto, pero 28 de 
 | 15 ideas | `production/IDEAS_ORIGINALES.md` |
 | 6 guiones completos | `production/GUIONES_EXPERIMENTALES.md` |
 | Edición, voz, música y versión con IA por formato | `production/FORMATOS_COMPLETOS.md` |
-| **Video de muestra: "La cubeta" v3, 68 s** | `production/la_cubeta/la_cubeta_v3.mp4` |
+| **Video de muestra: "La cubeta" v1, 65 s** | `production/la_cubeta/la_cubeta_v1.mp4` |
 
 **Edición recomendada:** voz e imagen desde el segundo 0 · cambiar el tamaño de toma en cada corte · golpe solo en la palabra o el objeto clave · un respiro antes del remate · la última imagen regresa a la primera.
 
@@ -92,7 +92,7 @@ Los 6 videos más vistos dan de 65 a 111 golpes visuales por minuto, pero 28 de 
 6. Publicar, anotar y decidir con números.
 
 ### Siete días
-El calendario completo está en `production/PLAN_7_DIAS.md`. Si se aprueba, **"La cubeta" v3 entra el día 1**. Días 1 a 4: historias distintas. Día 5: seguir la que gane. Día 6: mismo guion con otro inicio. Día 7: lectura final. Con 12 historias distintas hay cerca de 67 % de ver un éxito, **si** se comportan como la muestra. "Éxito" es 10 veces la mediana del canal: en uno nuevo pueden ser unos pocos miles de vistas.
+El calendario completo está en `production/PLAN_7_DIAS.md`. Si se aprueba, **"La cubeta" v1 entra el día 1**. Días 1 a 4: historias distintas. Día 5: seguir la que gane. Día 6: mismo guion con otro inicio. Día 7: lectura final. Con 12 historias distintas hay cerca de 67 % de ver un éxito, **si** se comportan como la muestra. "Éxito" es 10 veces la mediana del canal: en uno nuevo pueden ser unos pocos miles de vistas.
 
 ### Qué medir (a 1 h, 24 h, 48 h y 7 días)
 Retención a 3 s · porcentaje visto · vistos contra deslizados · compartidos, guardados y comentarios por mil · seguidores ganados · minutos de producción.
@@ -106,7 +106,7 @@ Retención a 3 s · porcentaje visto · vistos contra deslizados · compartidos,
 | La pista sembrada hace que lo vuelvan a ver | Dos finales de "La cubeta" y su retención |
 
 ### Próximos pasos
-1. Que el usuario diga si aprueba el ritmo de "La cubeta" v3.
+1. Partir de "La cubeta" v1, la que eligió el usuario, y cambiar solo lo que pida.
 2. Cambiar la voz, que es lo más débil. Las opciones de pago requieren permiso.
 3. Escribir otras dos reglas para el mismo pueblo. Candidata: "si dices 'ya voy en camino', apareces donde de verdad estás". Falta buscar si ya existe.
 4. Publicar varias historias. **No seguir buscando la pieza mágica en videos ajenos:** lo que falta solo sale con retención propia.

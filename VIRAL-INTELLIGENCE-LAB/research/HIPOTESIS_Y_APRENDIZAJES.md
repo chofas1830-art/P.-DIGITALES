@@ -55,3 +55,4 @@ Estados: **viva** · **debilitada** · **caída** · **asociación** (hay relaci
 | 14:27 | H18, H20, H21 y H24 sin apoyo; H23 descartada; se deja de buscar la pieza mágica | E07 a ciegas y confirmación con 38 videos nuevos |
 | 14:42 | El ritmo deja de ser meta | La v2 cumplía la cifra y al usuario le pareció apresurada |
 | 18:36 | H20 corregida, H25 baja a "sin apoyo" y la estructura madre se declara criterio de oficio | Auditoría final contra datos crudos |
+| 28-dic, tras el cierre | La cubeta vuelve a la v1 | El usuario la prefirió sobre las dos versiones "mejoradas" |

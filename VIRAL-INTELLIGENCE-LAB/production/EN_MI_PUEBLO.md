@@ -74,7 +74,7 @@ Iguales, copiarse, pagar bailando, mentir, gritar, volar, leer la mente, ser gig
 
 **Primera muestra:** `la_cubeta/la_cubeta_v1.mp4` (65 s). En las dos, "Menos yo" pasa en el cuarto de Toño, para que la cubeta vieja se vea desde el segundo 5.
 
-**Vigente: la versión 3** (`la_cubeta/la_cubeta_v3.mp4`, 68 s): esta misma historia con más pausas. La versión 2, con otra historia, se descartó.
+**Vigente: la versión 1.** La 2 (otra historia, muy rápida) y la 3 (más pausas y cámaras) se descartaron: el usuario prefirió la primera.
 
 ## Guion (68 s)
 [0-3] VOZ: En mi pueblo, si le pones una cubeta, es tuyo.

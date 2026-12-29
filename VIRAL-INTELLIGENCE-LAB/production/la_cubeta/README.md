@@ -7,7 +7,9 @@ Borrador para evaluar la idea. Todo por código y gratis: 3D en Three.js, voz de
 4. `mkdir cuadros`, y `node pinta.js video 0 4` … `3 4` en paralelo (cuadros a 24 fps).
 5. `ffmpeg -framerate 24 -i cuadros/%05d.jpg -i audio.wav -c:v libx264 -pix_fmt yuv420p -c:a aac -shortest cubeta.mp4`
 
-**Vigente: versión 3** (`v3/`), historia original con más pausas y segundas cámaras (`SEG`).
+**Vigente: versión 1**, las fuentes de esta carpeta. Es la que eligió el usuario.
+
+**Versión 3, descartada** (`v3/`): más pausas y segundas cámaras (`SEG`).
 
 **Versión 2, descartada:** fuentes en `v2/`. Mismos pasos; `tiempo.py` reparte los cortes (`cor`) y los golpes con sacudida y explosión (`hit`), y `escena.html` tiene varios ángulos por toma (`ang`).
 

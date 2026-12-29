@@ -25,6 +25,6 @@ Páginas fuera de la red permitida: atlascloud.ai, clippie.ai, knowyourmeme.com,
 **CERRADO el 28-dic-2026 a las 18:37.** Informe en `INFORME_FINAL.md`. Lo de abajo es para cuando se retome.
 
 ## Siguiente ciclo (FOCO: "En mi pueblo todos… menos yo")
-1. El usuario pidió comparar sin piedad y una estructura para cualquier historia: hecho en E07 y `production/ESTRUCTURA_MADRE.md`, con guion de La cubeta v2. La v2 (pelea de cubetas, muy rápida) no le gustó: apresurada, y prefirió la historia anterior. Vigente: v3, historia original con más pausas. Falta su opinión; no volver a la v2.
+1. El usuario pidió comparar sin piedad y una estructura para cualquier historia: hecho en E07 y `production/ESTRUCTURA_MADRE.md`, con guion de La cubeta v2. La v2 (pelea de cubetas, muy rápida) no le gustó: apresurada, y prefirió la historia anterior. La v3 (más pausas y cámaras) tampoco. **Vigente: v1.** Cambiar solo lo que pida.
 2. Otras dos reglas mexicanas para el mismo pueblo, revisando antes que no existan.
 3. No volver a buscar "la pieza mágica" en cortes, duración, coro, "menos yo", pista sembrada ni cadena causal: ya se midió. Lo que falta solo sale publicando.

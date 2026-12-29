@@ -27,7 +27,7 @@ Pasa solo si cumple las tres:
 4. **Una frase para mandar.** Escríbela primero. Debe servir fuera del video: "yo ya aparté".
 
 ## Ritmo: referencia, no obligación
-**Decisión del usuario (28-dic):** la v2 de La cubeta, con 84 golpes visuales por minuto, se sintió apresurada y su historia no gustó. Se volvió a la historia original con más pausas (v3). Primero que se entienda y se sienta; la velocidad va después. Los números de abajo describen a los más vistos, no son meta.
+**Decisión del usuario (28-dic):** la v2 de La cubeta, con 84 golpes visuales por minuto, se sintió apresurada y su historia no gustó. La v3, historia original con más pausas y cámaras, tampoco le ganó a la v1, que es la vigente. Primero que se entienda y se sienta; la velocidad va después. Los números de abajo describen a los más vistos, no son meta.
 
 - **65 golpes visuales por minuto o más**: corte, acercamiento de golpe, sacudida, explosión o algo que cae. Uno cada 0.9 s.
 - Cada corte cambia de tamaño: general → cara → objeto muy de cerca. Nunca dos tomas iguales seguidas.

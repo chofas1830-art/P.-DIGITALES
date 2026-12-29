@@ -3,7 +3,7 @@ Meta: aprender qué **historia** jala, no hacerse viral en una semana. Con la ta
 
 | Día | Qué se publica | Qué se decide |
 |---|---|---|
-| 1 | La cubeta v3 (si se aprueba), G6 ovnis y G5 bache | Nada. Solo registrar |
+| 1 | La cubeta v1, G6 ovnis y G5 bache | Nada. Solo registrar |
 | 2 | G2 boda y G3 kilo | Nada |
 | 3 | G1 vaca y una segunda del mundo local (otra esquina) | Primera lectura a 48 h de los del día 1 |
 | 4 | G4 cobijas e idea 8 | Comparar estructuras por retención, no por vistas |
