@@ -22,7 +22,7 @@ Ciclo 3 YouTube (IA): @eldato_of, @MonitosExagerados, @jacartoonstudio, @Irvingg
 Ciclo 4 (formato "menos yo"): YouTube "en mi pueblo todos menos yo roblox", "…ya tienen… animacion", "…historia roblox ia", "in my town everyone except me roblox animation story", "en este pueblo todos menos yo", cuatro consultas de apodo y cuatro de cubeta. TikTok: @larpniverse, @darkxhalls, @chillibloxii, @geloshorts, @simpyvhs. Fallan: @leorobloxq, @rollocriollo.
 Páginas fuera de la red permitida: atlascloud.ai, clippie.ai, knowyourmeme.com, virlo.ai (solo leídas por buscador).
 
-**CERRADO el 28-dic-2026 a las 19:00.** Informe en `INFORME_FINAL.md`. Lo de abajo es para cuando se retome.
+**CERRADO el 28-dic-2026 a las 18:37.** Informe en `INFORME_FINAL.md`. Lo de abajo es para cuando se retome.
 
 ## Siguiente ciclo (FOCO: "En mi pueblo todos… menos yo")
 1. El usuario pidió comparar sin piedad y una estructura para cualquier historia: hecho en E07 y `production/ESTRUCTURA_MADRE.md`, con guion de La cubeta v2. La v2 (pelea de cubetas, muy rápida) no le gustó: apresurada, y prefirió la historia anterior. Vigente: v3, historia original con más pausas. Falta su opinión; no volver a la v2.

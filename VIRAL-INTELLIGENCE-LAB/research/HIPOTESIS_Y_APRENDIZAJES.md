@@ -54,4 +54,4 @@ Estados: **viva** · **debilitada** · **caída** · **asociación** (hay relaci
 | 14:00 | Foco en "En mi pueblo todos… menos yo"; se descarta la regla del apodo por existir con 1.55 M y el mismo giro | Mensaje del usuario y captura de @GoopyBloxx |
 | 14:27 | H18, H20, H21 y H24 sin apoyo; H23 descartada; se deja de buscar la pieza mágica | E07 a ciegas y confirmación con 38 videos nuevos |
 | 14:42 | El ritmo deja de ser meta | La v2 cumplía la cifra y al usuario le pareció apresurada |
-| 18:40 | H20 corregida, H25 baja a "sin apoyo" y la estructura madre se declara criterio de oficio | Auditoría final contra datos crudos |
+| 18:36 | H20 corregida, H25 baja a "sin apoyo" y la estructura madre se declara criterio de oficio | Auditoría final contra datos crudos |

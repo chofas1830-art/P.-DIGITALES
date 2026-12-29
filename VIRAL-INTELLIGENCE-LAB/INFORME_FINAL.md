@@ -1,5 +1,5 @@
 # INFORME FINAL · Viral Intelligence Lab
-28 de diciembre de 2026. Trabajo de 12:50 a 14:42 y cierre de 18:32 a 19:00 CDMX. Para ponerse al día en un minuto: `HANDOFF.md`.
+28 de diciembre de 2026. Trabajo de 12:50 a 14:42 y cierre de 18:32 a 18:37 CDMX. Para ponerse al día en un minuto: `HANDOFF.md`.
 
 ## 1. Lo que hay que saber
 1. **No apareció una estructura que haga viral cualquier historia.** En tres creadores que dominan "En mi pueblo…" nada separó sus éxitos de sus fracasos: ni duración (57 videos), ni cortes (56), ni problema temprano o pista sembrada (18 historias, a ciegas). Con 18 solo se vería un efecto grande.

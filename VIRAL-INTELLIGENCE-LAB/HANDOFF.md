@@ -1,6 +1,6 @@
 # HANDOFF: léeme primero
 
-> Todo el laboratorio en una página, para otro Claude o para ti. Cierre: 28-dic-2026, 19:00 CDMX. Informe completo: `INFORME_FINAL.md`.
+> Todo el laboratorio en una página, para otro Claude o para ti. Cierre: 28-dic-2026, 18:37 CDMX. Informe completo: `INFORME_FINAL.md`.
 
 ## En 60 segundos
 **Meta:** videos cortos propios **hechos con IA o animación**, estilo "En mi pueblo todos… menos yo". Baratos, repetibles, en español de México.
